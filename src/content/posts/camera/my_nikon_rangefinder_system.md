@@ -29,7 +29,7 @@ series: 摄影
 同时介绍一些尼康旁轴S口的镜头  
 :::
   
-![](https://pic.aulypc0x0.online/data/nikon_rangefinders/nikon_sp&s3.webp)  
+![](https://pic.aulypc0x0.online/data/nikon_rangefinders/nikon_sp&s3.webp)
   
 -----------------------------------------------------------------
 
@@ -38,7 +38,7 @@ series: 摄影
 尼康SP是一款专业级可换镜头的35mm旁轴相机，于1957年推出  
 它是尼康自1948年推出尼康I以来旁轴相机研发的巅峰之作，并被誉为"当时最先进的旁轴相机"  
   
-![](https://pic.aulypc0x0.online/data/nikon_rangefinders/nikon_rangefinder_system.webp)  
+![](https://pic.aulypc0x0.online/data/nikon_rangefinders/nikon_rangefinder_system.webp)
   
 Nikon SP相机编号从6200000-6299999，但是最终并没有生产这么多  
 因编号区间存在空缺与跳号，实际生产总数约为 22348 台  
@@ -49,7 +49,7 @@ Nikon SP相机编号从6200000-6299999，但是最终并没有生产这么多
 主取景器放大倍率为1倍，取景框线对应50mm、85mm、105mm和135mm焦距  
 主取景器左侧还有一个较小的副取景器，取景框线对应28mm、35mm焦距，但未进行视差校正  
   
-![](https://pic.aulypc0x0.online/data/nikon_rangefinders/nikon_sp_border.webp)  
+![](https://pic.aulypc0x0.online/data/nikon_rangefinders/nikon_sp_border.webp)
   
 ## 外观  
 这款相机采用尼康的S卡口镜头，它是在康泰时C卡口的基础上改进而来  
@@ -64,8 +64,8 @@ Nikon SP相机编号从6200000-6299999，但是最终并没有生产这么多
 尼康进入单反时代的开山之作——尼康大F全部使用了钛合金快门帘  
 钛合金快门帘也出现在之后的F2、F3旗舰相机等身上  
   
-![](https://pic.aulypc0x0.online/data/nikon_rangefinders/metal_shutter.webp "钛合金金属快门帘")  
-![](https://pic.aulypc0x0.online/data/nikon_rangefinders/cloth_shutter.webp "布制快门帘")  
+![](https://pic.aulypc0x0.online/data/nikon_rangefinders/metal_shutter.webp "钛合金金属快门帘")
+![](https://pic.aulypc0x0.online/data/nikon_rangefinders/cloth_shutter.webp "布制快门帘")
   
 -----------------------------------------------------------------
 
@@ -85,8 +85,8 @@ S3复刻版是根据订单生产的，订单接受时间为2000年4月6日至200
   
 2002年6月，尼康推出了限量2000台的S3 LIMITED EDITION BLACK，该机型是在S3 Replica的基础上重新设计，并采用了黑色镀铬饰面  
   
-![](https://pic.aulypc0x0.online/data/nikon_rangefinders/nikon_s3_year_2000_millennium&box.webp "图片均来自ebay")  
-![](https://pic.aulypc0x0.online/data/nikon_rangefinders/nikon_s3_limited_edition_black&box.webp)  
+![](https://pic.aulypc0x0.online/data/nikon_rangefinders/nikon_s3_year_2000_millennium&box.webp "图片均来自ebay")
+![](https://pic.aulypc0x0.online/data/nikon_rangefinders/nikon_s3_limited_edition_black&box.webp)
   
 ## Nikkor-S 50mm f/1.4 Millennium  
 随着复刻S3一起的这颗镜头——Nikkor-S 50mm f/1.4 Millennium  
@@ -95,8 +95,8 @@ S3复刻版是根据订单生产的，订单接受时间为2000年4月6日至200
 并结合现代玻璃材质、改进镀膜与更严苛的制造公差重新打造的，成像质量很优秀  
 它也被许多人称为尼康的"Summilux杀手"  
   
-![](https://pic.aulypc0x0.online/data/nikon_rangefinders/nikon_s3.webp)  
-![](https://pic.aulypc0x0.online/data/nikon_rangefinders/nikkor_50f1.4_millennium_diagram.webp)  
+![](https://pic.aulypc0x0.online/data/nikon_rangefinders/nikon_s3.webp)
+![](https://pic.aulypc0x0.online/data/nikon_rangefinders/nikkor_50f1.4_millennium_diagram.webp)
   
 -----------------------------------------------------------------
 
@@ -113,8 +113,8 @@ S3复刻版是根据订单生产的，订单接受时间为2000年4月6日至200
   
 ## Nikkor-H·C 5cm f2 / Nikkor-S 5cm f1.4  
   
-![](https://pic.aulypc0x0.online/data/nikon_rangefinders/nikkor_50f1.4.webp "Nikkor S 5cm f1.4")  
-![](https://pic.aulypc0x0.online/data/nikon_rangefinders/nikkor_50f2.webp "Nikkor H·C 5cm f2")  
+![](https://pic.aulypc0x0.online/data/nikon_rangefinders/nikkor_50f1.4.webp "Nikkor S 5cm f1.4")
+![](https://pic.aulypc0x0.online/data/nikon_rangefinders/nikkor_50f2.webp "Nikkor H·C 5cm f2")
   
 同为50mm焦段的尼康原厂镜头，就放在一起介绍了  
 尼康Nikkor-S 5cm f/1.4（旁轴相机镜头，1950–1962年生产）采用7片3组Sonnar（松纳）结构  
@@ -126,15 +126,15 @@ S3复刻版是根据订单生产的，订单接受时间为2000年4月6日至200
 在当时镜片表面尚未采用抗反射涂层的情况下，有助于实现高透光率和低鬼影  
 :::
   
-![](https://pic.aulypc0x0.online/data/nikon_rangefinders/nikkor_50f1.4_diagram.webp "Nikkor S 5cm f1.4 光学结构")  
-![](https://pic.aulypc0x0.online/data/nikon_rangefinders/nikkor_50f2_diagram.webp "Nikkor H·C 5cm f2 光学结构")  
+![](https://pic.aulypc0x0.online/data/nikon_rangefinders/nikkor_50f1.4_diagram.webp "Nikkor S 5cm f1.4 光学结构")
+![](https://pic.aulypc0x0.online/data/nikon_rangefinders/nikkor_50f2_diagram.webp "Nikkor H·C 5cm f2 光学结构")
   
 ## Nikkor-P·C 10.5cm f2.5  
   
 <table>
   <tr>
-    <td><img src="https://pic.aulypc0x0.online/data/nikon_rangefinders/nikkor_105f2.5.webp" width=300 height=""></td>
-    <td><img src="https://pic.aulypc0x0.online/data/nikon_rangefinders/nikkor_105f2.5_diagram.webp" width=360 height=""></td>
+    <td><img src="https://pic.aulypc0x0.online/data/nikon_rangefinders/nikkor_105f2.5.webp" width=300 height="" loading="lazy"></td>
+    <td><img src="https://pic.aulypc0x0.online/data/nikon_rangefinders/nikkor_105f2.5_diagram.webp" width=360 height="" loading="lazy"></td>
   </tr>
 </table>
   
@@ -147,8 +147,8 @@ S3复刻版是根据订单生产的，订单接受时间为2000年4月6日至200
   
 <table>
   <tr>
-    <td><img src="https://pic.aulypc0x0.online/data/nikon_rangefinders/nikkor_135f3.5.webp" width=300 height=""></td>
-    <td><img src="https://pic.aulypc0x0.online/data/nikon_rangefinders/nikkor_135f3.5_diagram.webp" width=360 height=""></td>
+    <td><img src="https://pic.aulypc0x0.online/data/nikon_rangefinders/nikkor_135f3.5.webp" width=300 height="" loading="lazy"></td>
+    <td><img src="https://pic.aulypc0x0.online/data/nikon_rangefinders/nikkor_135f3.5_diagram.webp" width=360 height="" loading="lazy"></td>
   </tr>
 </table>
   
@@ -159,8 +159,8 @@ Nikkor-Q·C 13.5cm f3.5是在1950年代初推出的旁轴中长焦镜头，来�
   
 <table>
   <tr>
-    <td><img src="https://pic.aulypc0x0.online/data/nikon_rangefinders/voigtlander_50f1.5_3.webp" width=460 height=""></td>
-    <td><img src="https://pic.aulypc0x0.online/data/nikon_rangefinders/voigtlander_50f1.5_diagram.webp" width=460 height=""></td>
+    <td><img src="https://pic.aulypc0x0.online/data/nikon_rangefinders/voigtlander_50f1.5_3.webp" width=460 height="" loading="lazy"></td>
+    <td><img src="https://pic.aulypc0x0.online/data/nikon_rangefinders/voigtlander_50f1.5_diagram.webp" width=460 height="" loading="lazy"></td>
   </tr>
 </table>
   
@@ -172,8 +172,8 @@ Nikkor-Q·C 13.5cm f3.5是在1950年代初推出的旁轴中长焦镜头，来�
   
 <table>
   <tr>
-    <td><img src="https://pic.aulypc0x0.online/data/nikon_rangefinders/voigtlander_85f3.5_3.webp" width=460 height=""></td>
-    <td><img src="https://pic.aulypc0x0.online/data/nikon_rangefinders/voigtlander_85f3.5_4.webp" width=260 height=""></td>
+    <td><img src="https://pic.aulypc0x0.online/data/nikon_rangefinders/voigtlander_85f3.5_3.webp" width=460 height="" loading="lazy"></td>
+    <td><img src="https://pic.aulypc0x0.online/data/nikon_rangefinders/voigtlander_85f3.5_4.webp" width=260 height="" loading="lazy"></td>
   </tr>
 </table>
   
@@ -183,8 +183,8 @@ Nikkor-Q·C 13.5cm f3.5是在1950年代初推出的旁轴中长焦镜头，来�
   
 <table>
   <tr>
-    <td><img src="https://pic.aulypc0x0.online/data/nikon_rangefinders/voigtlander_85f3.5_5.webp" width=750 height=""></td>
-    <td><img src="https://pic.aulypc0x0.online/data/nikon_rangefinders/voigtlander_85f3.5_diagram.webp" width=300 height=""></td>
+    <td><img src="https://pic.aulypc0x0.online/data/nikon_rangefinders/voigtlander_85f3.5_5.webp" width=750 height="" loading="lazy"></td>
+    <td><img src="https://pic.aulypc0x0.online/data/nikon_rangefinders/voigtlander_85f3.5_diagram.webp" width=300 height="" loading="lazy"></td>
   </tr>
 </table>
   

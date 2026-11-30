@@ -18,6 +18,7 @@ import remarkSectionize from "remark-sectionize";
 import fuwariLinkCard from "./src/plugins/fuwari-link-card.ts"; /*链接卡片 */
 import { AdmonitionComponent } from "./src/plugins/rehype-component-admonition.mjs";
 import { GithubCardComponent } from "./src/plugins/rehype-component-github-card.mjs";
+import rehypeLazyImages from "./src/plugins/rehype-lazy-images.mjs"; /*AI做的图片懒加载 */
 import { parseDirectiveNode } from "./src/plugins/remark-directive-rehype.js";
 import { remarkExcerpt } from "./src/plugins/remark-excerpt.js";
 import remarkImageCaption from "./src/plugins/remark-image-caption.ts"; /*图片下方小标题 */
@@ -89,12 +90,14 @@ export default defineConfig({
 				remarkImageCaption,
 				{
 					className: "image-caption",
+					lazyLoad: true,
 				},
 			],
 			remarkSectionize,
 			parseDirectiveNode,
 		],
 		rehypePlugins: [
+			rehypeLazyImages /*ai做的正文连续![]引用图片懒加载	 */,
 			rehypeKatex,
 			rehypeSlug,
 			[
