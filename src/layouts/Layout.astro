@@ -173,6 +173,13 @@ const bannerOffset =
 }}>
 @tailwind components;
 @layer components {
+	.custom-md img.lazy-image {
+		width: 100%;
+		aspect-ratio: auto 3 / 2;
+	}
+
+/* 因为 .custom-md 是 Markdown.astro 输出内容的通用类，而 markdown-content 只是部分页面（如文章页）额外传入的类 */
+
 	.enable-banner.is-home #banner-wrapper {
 		@apply h-[var(--banner-height-home)] translate-y-[var(--banner-height-extend)]
 	}
@@ -335,6 +342,50 @@ function initCustomScrollbar() {
 	});
 }
 
+let lazyImageObserver: IntersectionObserver | undefined;
+
+function loadLazyImage(image: HTMLImageElement) {
+	const src = image.dataset.src;
+	if (!src) return;
+
+	const removePlaceholder = () => image.classList.remove("lazy-image");
+	image.addEventListener("load", removePlaceholder, { once: true });
+	image.addEventListener("error", removePlaceholder, { once: true });
+	image.src = src;
+	image.removeAttribute("data-src");
+}
+
+function initLazyImages() {
+	lazyImageObserver?.disconnect();
+
+	const images = document.querySelectorAll<HTMLImageElement>(
+		".custom-md img.lazy-image[data-src]",
+	);
+	if (!images.length) return;
+
+	if (typeof IntersectionObserver === "undefined") {
+		images.forEach(loadLazyImage);
+		return;
+	}
+
+	lazyImageObserver = new IntersectionObserver(
+		(entries, observer) => {
+			for (const entry of entries) {
+				if (!entry.isIntersecting) continue;
+
+				const image = entry.target;
+				if (!(image instanceof HTMLImageElement)) continue;
+
+				loadLazyImage(image);
+				observer.unobserve(image);
+			}
+		},
+		{ rootMargin: "200px 0px" },
+	);
+
+	images.forEach((image) => lazyImageObserver?.observe(image));
+}
+
 function showBanner() {
 	if (!siteConfig.banner.enable) return;
 	
@@ -353,6 +404,7 @@ function init() {
 	loadHue();
 	initCustomScrollbar();
 	showBanner();
+	initLazyImages();
 }
 
 /* Load settings when entering the site */
@@ -411,6 +463,8 @@ const setup = () => {
 		}
 	});
 	window.swup.hooks.on('page:view', () => {
+		initLazyImages()
+
 		// hide the temp high element when the transition is done
 		const heightExtend = document.getElementById('page-height-extend')
 		if (heightExtend) {

@@ -1,3 +1,5 @@
+//remark-image-caption.ts 处理 Markdown 图片，并提前生成 data-src、lazy-image 等懒加载标记//
+
 import deepmerge from "@fastify/deepmerge";
 import { type Child, type Properties, h } from "hastscript";
 import type {
@@ -134,8 +136,13 @@ const createImageProperties = (
 ): Properties => {
 	return {
 		alt: imageNode.alt,
-		src: imageNode.url,
-		...(lazyLoad && { loading: "lazy" }),
+		...(lazyLoad
+			? {
+					"data-src": imageNode.url,
+					className: ["lazy-image"],
+					loading: "lazy",
+				}
+			: { src: imageNode.url }),
 	};
 };
 

@@ -10,6 +10,7 @@ import { defineConfig } from "astro/config";
 import rehypeAutolinkHeadings from "rehype-autolink-headings";
 import rehypeComponents from "rehype-components"; /* Render the custom directive content */
 import rehypeKatex from "rehype-katex";
+import rehypeRaw from "rehype-raw"; // 解析原始 HTML，使懒加载处理能够识别 <img> 标签 //
 import rehypeSlug from "rehype-slug";
 import remarkDirective from "remark-directive"; /* Handle directives */
 import remarkGithubAdmonitionsToDirectives from "remark-github-admonitions-to-directives";
@@ -97,6 +98,7 @@ export default defineConfig({
 			parseDirectiveNode,
 		],
 		rehypePlugins: [
+			rehypeRaw, // 解析原始 HTML，使懒加载处理能够识别 <img> 标签 //
 			rehypeLazyImages /*ai做的正文连续![]引用图片懒加载	 */,
 			rehypeKatex,
 			rehypeSlug,

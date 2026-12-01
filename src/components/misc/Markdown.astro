@@ -2,7 +2,7 @@
 import path from 'node:path'
 import { getImage } from 'astro:assets';
 import { parseHTML } from "linkedom";
-import "@fontsource-variable/jetbrains-mono";
+import "@fontsource-variable/jetbrains-mono/index.css";
 import "@fontsource-variable/jetbrains-mono/wght-italic.css";
 
 interface Props {
@@ -27,7 +27,8 @@ await (async () => {
 	const re = /^(?![a-zA-Z]+:\/|\/)/;
 
 	for (const img of document.querySelectorAll("img")) {
-		const src = img.getAttribute("src");
+		const srcAttribute = img.hasAttribute("data-src") ? "data-src" : "src";
+		const src = img.getAttribute(srcAttribute);
 		if (!src || !re.test(src)) continue;
 
 		const normalizedPath = path
@@ -39,7 +40,7 @@ await (async () => {
 		try {
 			const module = await moduleLoader();
 			const result = await getImage({ src: module.default });
-			img.setAttribute("src", result.src);
+			img.setAttribute(srcAttribute, result.src);
 		} catch (error) {
 			console.warn(
 				`Skipping image "${normalizedPath}" due to processing error:`,

@@ -24,15 +24,15 @@ series: Photos
 使用sp还是诺日士直接扫描去色罩的话会偏色很厉害  
 正扫或者自己翻拍后自己校色感觉还行  
 由于一直在会场内，所以没拍日光下的样片  
-<img src="https://pic.aulypc0x0.online/film/13_Harman-phoenix2_135_C41/000000710036.webp" border=0 loading="lazy">
-<img src="https://pic.aulypc0x0.online/film/13_Harman-phoenix2_135_C41/000000710033.webp" border=0 loading="lazy">
-<img src="https://pic.aulypc0x0.online/film/13_Harman-phoenix2_135_C41/000000710032.webp" border=0 loading="lazy">
-<img src="https://pic.aulypc0x0.online/film/13_Harman-phoenix2_135_C41/000000710030.webp" border=0 loading="lazy">
-<img src="https://pic.aulypc0x0.online/film/13_Harman-phoenix2_135_C41/000000710021.webp" border=0 loading="lazy">
-<img src="https://pic.aulypc0x0.online/film/13_Harman-phoenix2_135_C41/000000710014.webp" border=0 loading="lazy">
-<img src="https://pic.aulypc0x0.online/film/13_Harman-phoenix2_135_C41/000000710012.webp" border=0 loading="lazy">
-<img src="https://pic.aulypc0x0.online/film/13_Harman-phoenix2_135_C41/000000710010.webp" border=0 loading="lazy">
-<img src="https://pic.aulypc0x0.online/film/13_Harman-phoenix2_135_C41/000000710009.webp" border=0 loading="lazy">
-<img src="https://pic.aulypc0x0.online/film/13_Harman-phoenix2_135_C41/000000710007.jpg" border=0 loading="lazy">
-<img src="https://pic.aulypc0x0.online/film/13_Harman-phoenix2_135_C41/000000710004.webp" border=0 loading="lazy">
-<img src="https://pic.aulypc0x0.online/film/13_Harman-phoenix2_135_C41/000000710002.webp" border=0 loading="lazy">
+![](https://pic.aulypc0x0.online/film/13_Harman-phoenix2_135_C41/000000710036.webp)
+![](https://pic.aulypc0x0.online/film/13_Harman-phoenix2_135_C41/000000710033.webp)
+![](https://pic.aulypc0x0.online/film/13_Harman-phoenix2_135_C41/000000710032.webp)
+![](https://pic.aulypc0x0.online/film/13_Harman-phoenix2_135_C41/000000710030.webp)
+![](https://pic.aulypc0x0.online/film/13_Harman-phoenix2_135_C41/000000710021.webp)
+![](https://pic.aulypc0x0.online/film/13_Harman-phoenix2_135_C41/000000710014.webp)
+![](https://pic.aulypc0x0.online/film/13_Harman-phoenix2_135_C41/000000710012.webp)
+![](https://pic.aulypc0x0.online/film/13_Harman-phoenix2_135_C41/000000710010.webp)
+![](https://pic.aulypc0x0.online/film/13_Harman-phoenix2_135_C41/000000710009.webp)
+![](https://pic.aulypc0x0.online/film/13_Harman-phoenix2_135_C41/000000710007.jpg)
+![](https://pic.aulypc0x0.online/film/13_Harman-phoenix2_135_C41/000000710004.webp)
+![](https://pic.aulypc0x0.online/film/13_Harman-phoenix2_135_C41/000000710002.webp)
