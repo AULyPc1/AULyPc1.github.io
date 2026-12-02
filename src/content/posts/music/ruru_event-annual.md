@@ -1394,7 +1394,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   <tr>
     <td class="tg-81ec">Tr.5</td>
     <td class="tg-81ec" colspan="4">Sunshine Drivin'</td>
-    <td class="tg-81ec" colspan="2"></td>
+    <td class="tg-81ec" colspan="2"> / </td>
   </tr>
   <tr>
     <td class="tg-81ec">Tr.6</td>
@@ -1404,8 +1404,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   <tr>
     <td class="tg-81ec">Tr.7</td>
     <td class="tg-81ec" colspan="4">Dream Continuum</td>
-    <td class="tg-81ec" colspan="2">Vocal：BΣretta Crossrain / Mix Assist：
-黒衣音波</td>
+    <td class="tg-81ec" colspan="2">Vocal：BΣretta Crossrain / Mix Assist：黒衣音波</td>
   </tr>
   <tr>
     <td class="tg-81ec">Tr.8</td>
@@ -1467,7 +1466,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   </tr></thead>
 <tbody>
   <tr>
-    <td class="tg-81ec" colspan="5" rowspan="10"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/Explorer.webp"  data-tilt data-tilt-max="5" alt="Image" width="400" height="400"></td>
+    <td class="tg-81ec" colspan="5" rowspan="11"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/Explorer.webp"  data-tilt data-tilt-max="5" alt="Image" width="400" height="400"></td>
     <td class="tg-81ec">CD编号</td>
     <td class="tg-81ec">wkwk-022</td>
   </tr>
@@ -1481,7 +1480,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   </tr>
   <tr>
     <td class="tg-81ec">BOOTH网站</td>
-    <td class="tg-81ec">https://fascinationbox.booth.pm/items/9060306</td>
+    <td class="tg-81ec">https://fascinationbox.<br>booth.pm/items/9060306</td>
   </tr>
   <tr>
     <td class="tg-81ec" colspan="2">简介 / About</td>
@@ -1497,7 +1496,11 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
     <td class="tg-81ec" colspan="2">Credit / Staff</td>
   </tr>
   <tr>
-    <td class="tg-81ec">Music & Lyrics</td>
+    <td class="tg-81ec">Music</td>
+    <td class="tg-81ec">Wakuwaku Miwaku</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Lyrics</td>
     <td class="tg-81ec">Wakuwaku Miwaku</td>
   </tr>
   <tr>
@@ -1531,7 +1534,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
 .tg th{border-color:black;border-style:solid;border-width:1px;font-family:"LXGW WenKai Screen" Arial, sans-serif;font-size:14px;
   font-weight:normal;overflow:hidden;padding:5px 5px;word-break:normal;}
 .tg .tg-81ec{background-color:#ffffff;border-color:#c0c0c0;text-align:center;vertical-align:top}
-.tg .tg-80ec{background-color:#ffffff;border-color:#c0c0c0;font-size:80%;text-align:center;vertical-align:top}
+.tg .tg-80ec{background-color:#ffffff;border-color:#c0c0c0;font-size:90%;text-align:center;vertical-align:top}
 .tg .tg-ruru{background-color:#ffffff;border-color:#c0c0c0;color:#e597b2;text-align:center;vertical-align:top}
 .tg .tg-4ipx{background-color:#ffffff;border-color:#c0c0c0;font-weight:bold;text-align:center;vertical-align:top}
 .tg .tg-515r{background-color:#ffffff;border-color:#c0c0c0;font-size:100%;text-align:center;vertical-align:top}
@@ -1559,7 +1562,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   </tr></thead>
 <tbody>
   <tr>
-    <td class="tg-81ec" colspan="5" rowspan="14"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/スタートしたらあっちゅーま！.webp"  data-tilt data-tilt-max="5" alt="Image" width="400" height="400"></td>
+    <td class="tg-81ec" colspan="5" rowspan="12"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/スタートしたらあっちゅーま！.webp"  data-tilt data-tilt-max="5" alt="Image" width="400" height="400"></td>
     <td class="tg-81ec">CD编号</td>
     <td class="tg-81ec">—</td>
   </tr>
@@ -1574,12 +1577,6 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   <tr>
     <td class="tg-81ec">特设网站</td>
     <td class="tg-81ec">https://attyuma.netlify.app/</td>
-  </tr>
-  <tr>
-    <td class="tg-81ec" colspan="2">简介 / About</td>
-  </tr>
-  <tr>
-    <td class="tg-80ec" colspan="2" rowspan="3">生徒から寄せられる様々な問題を解決する組織、生徒会執行部。<br>現在の構成は「生徒会長･月乃」「副会長･つぐ」「書記･るる」の3名。<br>今日も様々な悩みが目安箱に投函される。内容は、体育祭への熱い想い・テスト前の勉強方法・犬が校内に迷い込んでいると様々…。中には、ものすごくへんてこな内容も。<br>今日も学園の平和のため、私たちは歌います！</td>
   </tr>
   <tr>
   </tr>
@@ -1609,6 +1606,12 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
     <td class="tg-81ec">鳴宮ユキ</td>
   </tr>
   <tr>
+    <td class="tg-81ec" colspan="7">简介 / About</td>
+  </tr>
+  <tr>
+    <td class="tg-80ec" colspan="7">生徒から寄せられる様々な問題を解決する組織、生徒会執行部。<br>現在の構成は「生徒会長･月乃」「副会長･つぐ」「書記･るる」の3名。<br>今日も様々な悩みが目安箱に投函される。内容は、購買のメニュー追加依頼・部活動激励・恋愛相談と様々…。中には、ものすごくへんてこな内容も。<br>今日も学園の平和のため、私たちは歌います！</td>
+  </tr>
+  <tr>
     <td class="tg-81ec" colspan="7">曲目 / Tracklist</td>
   </tr>
   <tr>
@@ -1624,7 +1627,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   <tr>
     <td class="tg-ruru">Tr.3</td>
     <td class="tg-ruru" colspan="4">ワンダフル！ウィッシュ！</td>
-    <td class="tg-ruru" colspan="2">Music & Lyric：市瀬るぽ / Guitar：C'Na / Mix：妃舞ゆにこ</td>
+    <td class="tg-ruru" colspan="2">Music & Lyric：市瀬るぽ <br> Guitar：C'Na <br> Mix：妃舞ゆにこ</td>
   </tr>
   <tr>
     <td class="tg-ruru">Tr.4</td>
