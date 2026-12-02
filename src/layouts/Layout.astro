@@ -2,6 +2,7 @@
 import "@fontsource/roboto/400.css";
 import "@fontsource/roboto/500.css";
 import "@fontsource/roboto/700.css";
+import tiltScriptUrl from "../../tilt.jquery.js?url"; // ←仓库根目录引用图片3D倾斜功能js //
 
 import { profileConfig, siteConfig } from "@/config";
 import ConfigCarrier from "@components/ConfigCarrier.astro";
@@ -160,7 +161,7 @@ const bannerOffset =
 
 		<!--👇图片3D倾斜功能 -->
 		<script defer src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-		<script defer src="/tilt.jquery.js"></script>
+		<script defer src={tiltScriptUrl}></script>
 		<!--👆图片3D倾斜功能 -->
 
 	</body>
