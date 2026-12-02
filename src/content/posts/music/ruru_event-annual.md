@@ -129,7 +129,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   </tr></thead>
 <tbody>
   <tr>
-    <td class="tg-81ec" colspan="5" rowspan="14"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/%E6%80%AA%E7%9B%97%E3%83%AB%E3%83%84%E3%82%A7%E3%83%AB%E3%81%AE%E8%8F%AF%E9%BA%97%E3%81%AA%E3%82%8B%E4%BA%88%E5%91%8A%E7%8A%B6.webp"  data-tilt data-tilt-max="5" alt="Image" width="400" height="379"></td>
+    <td class="tg-81ec" colspan="5" rowspan="13"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/%E3%81%84%E3%81%BE%E3%80%81%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E3%82%81%E3%81%8F%E3%82%8B%E3%81%A8%E3%81%8D.webp"  data-tilt data-tilt-max="5" alt="Image" width="400" height="379"></td>
     <td class="tg-81ec">CD编号</td>
     <td class="tg-81ec">RURU-0004</td>
   </tr>
@@ -149,7 +149,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
     <td class="tg-81ec" colspan="2">简介 / About</td>
   </tr>
   <tr>
-    <td class="tg-81ec" colspan="2" rowspan="3">「これは君に贈る傑作のプラン」</td>
+    <td class="tg-81ec" colspan="2" rowspan="3">るる 4th mini album『いま、ページをめくるとき』<br>新たな視点で開かれた本のページは貴方にどう映るだろうか。<br>理想的？現実的？まあ、とりあえず読んでみてよ。話はまずそれからだ。<br>そうだな、私はこれを"新釈"と貴方に提示しよう。</td>
   </tr>
   <tr>
   </tr>
@@ -163,12 +163,8 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
     <td class="tg-81ec">Dios/シグナルP</td>
   </tr>
   <tr>
-    <td class="tg-81ec">Mix</td>
-    <td class="tg-81ec">石塚陽大(Hifumi,inc.)</td>
-  </tr>
-  <tr>
     <td class="tg-81ec">Jacket Illust</td>
-    <td class="tg-81ec">らいす</td>
+    <td class="tg-81ec">杜本</td>
   </tr>
   <tr>
     <td class="tg-81ec">Design</td>
@@ -176,40 +172,35 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   </tr>
   <tr>
     <td class="tg-81ec">XFD</td>
-    <td class="tg-81ec">宮三</td>
+    <td class="tg-81ec">UBI</td>
   </tr>
   <tr>
     <td class="tg-515r" colspan="7">曲目 / Tracklist</td>
   </tr>
   <tr>
-    <td class="tg-81ec">Tr.1</td>
-    <td class="tg-81ec" colspan="4">余白の庭</td>
-    <td class="tg-81ec" colspan="2">Music＆Lyrics:Fty</td>
+    <td class="tg-ruru">Tr.1</td>
+    <td class="tg-ruru" colspan="4">行先未定のアンコール</td>
+    <td class="tg-ruru" colspan="2">Music:Qutabire　Lyrics:Lyra</td>
   </tr>
   <tr>
-    <td class="tg-81ec">Tr.2</td>
-    <td class="tg-81ec" colspan="4">華麗なるスペクタクル</td>
-    <td class="tg-81ec" colspan="2">Music＆Lyrics:GYU P</td>
+    <td class="tg-ruru">Tr.2</td>
+    <td class="tg-ruru" colspan="4">メディカルルセンターへようこそ</td>
+    <td class="tg-ruru" colspan="2">Music＆Lyrics:立秋</td>
   </tr>
   <tr>
-    <td class="tg-81ec">Tr.3</td>
-    <td class="tg-81ec" colspan="4">FRONT PAGE</td>
-    <td class="tg-81ec" colspan="2">Music:Osanzi　Lyrics:Sekimen</td>
+    <td class="tg-ruru">Tr.3</td>
+    <td class="tg-ruru" colspan="4">31のフェッテ</td>
+    <td class="tg-ruru" colspan="2">Music:牧野太洋　Lyrics:桜木うみ</td>
   </tr>
   <tr>
-    <td class="tg-81ec">Tr.4</td>
-    <td class="tg-81ec" colspan="4">トワ・モナムール</td>
-    <td class="tg-81ec" colspan="2">Music:Tansa　Lyrics:桜木うみ</td>
-  </tr>
-    <tr>
-    <td class="tg-81ec">Tr.5</td>
-    <td class="tg-81ec" colspan="4">トレゾールの美学</td>
-    <td class="tg-81ec" colspan="2">Music＆Lyrics:Tama</td>
+    <td class="tg-ruru">Tr.4</td>
+    <td class="tg-ruru" colspan="4">カレンダーには花言葉</td>
+    <td class="tg-ruru" colspan="2">Music＆Lyrics:けーえぬP</td>
   </tr>
   <tr>
-    <td class="tg-81ec">Tr.6</td>
-    <td class="tg-81ec" colspan="4">フィナリス・ルクス</td>
-    <td class="tg-81ec" colspan="2">Music＆Lyrics:櫻澤ヒカル(Hifumi,inc.)</td>
+    <td class="tg-ruru">Tr.5</td>
+    <td class="tg-ruru" colspan="4">合言葉はトキメキシロップ</td>
+    <td class="tg-ruru" colspan="2">Music＆Lyrics:どんの音楽工房</td>
   </tr>
 </tbody></table>
 </div>
