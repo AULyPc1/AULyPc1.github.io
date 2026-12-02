@@ -41,9 +41,6 @@ If there is any infringement, please contact me to delete
 侵害がある場合は、削除するために私に連絡してください  
 :::
 
-:::warning
-已更新至2025年秋M3  
-  
 后续计划  
 1.对各视频及音频进行本地缓存整理汇总  
 2.增添ruru在twitter及twitcasting有关直播时间点  
@@ -94,6 +91,128 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
 
 # 个人作品
 ## 2026年<!-- 个人作品 2026-->
+### 月に叢雲、花吹雪—5th mini album<!-- 2026.10.25 -->
+<div class="table-wrapper" style="width:100%;overflow:visible;">
+<style>
+.tg  {border-collapse:collapse;border-spacing:0;}
+.tg td{border-color:black;border-style:solid;border-width:1px;font-family:"LXGW WenKai Screen" Arial, sans-serif;font-size:14px;
+  overflow:hidden;padding:5px 5px;word-break:normal;}
+.tg th{border-color:black;border-style:solid;border-width:1px;font-family:"LXGW WenKai Screen" Arial, sans-serif;font-size:14px;
+  font-weight:normal;overflow:hidden;padding:5px 5px;word-break:normal;}
+.tg .tg-81ec{background-color:#ffffff;border-color:#c0c0c0;text-align:center;vertical-align:top}
+.tg .tg-80ec{background-color:#ffffff;border-color:#c0c0c0;font-size:90%;text-align:center;vertical-align:top}
+.tg .tg-ruru{background-color:#ffffff;border-color:#c0c0c0;color:#e597b2;text-align:center;vertical-align:top}
+.tg .tg-4ipx{background-color:#ffffff;border-color:#c0c0c0;font-weight:bold;text-align:center;vertical-align:top}
+.tg .tg-515r{background-color:#ffffff;border-color:#c0c0c0;font-size:100%;text-align:center;vertical-align:top}
+.tg img {max-width:100%;height:auto;display:block;margin:auto;}
+/* 让表格缩放时居中 */
+.scale-table {
+  margin: 0 auto;
+  display: block;
+}
+</style>
+<table class="tg scale-table" style="table-layout: fixed; width: 800px"><colgroup>
+<col style="width: 127px">
+<col style="width: 64px">
+<col style="width: 50px">
+<col style="width: 108px">
+<col style="width: 65px">
+<col style="width: 142px">
+<col style="width: 244px">
+</colgroup>
+<thead>
+  <tr>
+    <th class="tg-4ipx" colspan="5">月に叢雲、花吹雪</th>
+    <th class="tg-81ec" colspan="2">るるの郵便屋さん -Ruru's Post Office</th>
+  </tr></thead>
+<tbody>
+  <tr>
+    <td class="tg-81ec" colspan="5" rowspan="14"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/%E6%9C%88%E3%81%AB%E5%8F%A2%E9%9B%B2%E3%80%81%E8%8A%B1%E5%90%B9%E9%9B%AA.webp"  data-tilt data-tilt-max="5" alt="Image" width="400" height="400"></td>
+    <td class="tg-81ec">CD编号</td>
+    <td class="tg-81ec">RURU-0005</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">日期</td>
+    <td class="tg-81ec">2026-10-25 (2026秋M3-58th)</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">价格</td>
+    <td class="tg-81ec">2000JPY (Event)</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">特设网站</td>
+    <td class="tg-81ec">https://ruru0005.pages.dev/</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec" colspan="2">简介 / About</td>
+  </tr>
+  <tr>
+    <td class="tg-80ec" colspan="2" rowspan="3">北の大地。夜。冷たい風が吹いてる。<br>政府軍の組織「新鳴隊」は、新派閥の軍から攻撃を受け、彼らの故郷から遠く離れた北方の土地で籠城作戦を実行していた。<br>「この手紙を俺の故郷、日向野に届けてくれないか」</td>
+  </tr>
+  <tr>
+  </tr>
+  <tr>
+  </tr>
+  <tr>
+    <td class="tg-81ec" colspan="2">Credit / Staff</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Produce &amp; Vocal</td>
+    <td class="tg-81ec">るる</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Mixing &amp; Mastering</td>
+    <td class="tg-81ec">Dios/シグナルP</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Jacket Illust</td>
+    <td class="tg-81ec">らいす</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Design</td>
+    <td class="tg-81ec">ヤシロキラ</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">XFD</td>
+    <td class="tg-81ec">柴崎コータ</td>
+  </tr>
+  <tr>
+    <td class="tg-515r" colspan="7">曲目 / Tracklist</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Tr.1</td>
+    <td class="tg-81ec" colspan="4">帰花よ</td>
+    <td class="tg-81ec" colspan="2">Music＆Lyrics:Fty　AcousticGuitar:シンナイコウジ</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Tr.2</td>
+    <td class="tg-81ec" colspan="4">気嵐</td>
+    <td class="tg-81ec" colspan="2">Music＆Lyrics:Tama</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Tr.3</td>
+    <td class="tg-81ec" colspan="4">踊れや！大乱世！</td>
+    <td class="tg-81ec" colspan="2">Music＆Lyrics:木瀬のん</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Tr.4</td>
+    <td class="tg-81ec" colspan="4">徒、花吹雪</td>
+    <td class="tg-81ec" colspan="2">Music:鈴谷皆人(Vivid Lila)　Lyrics:Sekimen　Guitar&amp;Bass:花形真喜</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Tr.5</td>
+    <td class="tg-81ec" colspan="4">芽吹くなら</td>
+    <td class="tg-81ec" colspan="2">Music＆Lyrics:天束</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Tr.6</td>
+    <td class="tg-81ec" colspan="4">ミレニアム</td>
+    <td class="tg-81ec" colspan="2">Music:ハム　Lyrics:桜木うみ　Guitar, Arrange Support:Keita Hasegawa</td>
+  </tr>
+</tbody></table>
+</div>
+
+---------------------------------------------------------------------------------------
 ### いま、ページをめくるとき—4th mini album<!-- 2026.04.26 -->
 <div class="table-wrapper" style="width:100%;overflow:visible;">
 <style>
@@ -103,6 +222,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
 .tg th{border-color:black;border-style:solid;border-width:1px;font-family:"LXGW WenKai Screen" Arial, sans-serif;font-size:14px;
   font-weight:normal;overflow:hidden;padding:5px 5px;word-break:normal;}
 .tg .tg-81ec{background-color:#ffffff;border-color:#c0c0c0;text-align:center;vertical-align:top}
+.tg .tg-80ec{background-color:#ffffff;border-color:#c0c0c0;font-size:90%;text-align:center;vertical-align:top}
 .tg .tg-ruru{background-color:#ffffff;border-color:#c0c0c0;color:#e597b2;text-align:center;vertical-align:top}
 .tg .tg-4ipx{background-color:#ffffff;border-color:#c0c0c0;font-weight:bold;text-align:center;vertical-align:top}
 .tg .tg-515r{background-color:#ffffff;border-color:#c0c0c0;font-size:100%;text-align:center;vertical-align:top}
@@ -149,7 +269,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
     <td class="tg-81ec" colspan="2">简介 / About</td>
   </tr>
   <tr>
-    <td class="tg-81ec" colspan="2" rowspan="3">るる 4th mini album『いま、ページをめくるとき』<br>新たな視点で開かれた本のページは貴方にどう映るだろうか。<br>理想的？現実的？まあ、とりあえず読んでみてよ。話はまずそれからだ。<br>そうだな、私はこれを"新釈"と貴方に提示しよう。</td>
+    <td class="tg-80ec" colspan="2" rowspan="3">新たな視点で開かれた本のページは貴方にどう映るだろうか。<br>理想的？現実的？まあ、とりあえず読んでみてよ。話はまずそれからだ。<br>そうだな、私はこれを"新釈"と貴方に提示しよう。</td>
   </tr>
   <tr>
   </tr>
@@ -557,9 +677,966 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
 
 ---------------------------------------------------------------------------------------
 
-# 合作作品 
-## 2025年<!-- 合作作品 2025-->
+# 合作作品
+## 2026年<!-- 合作作品 2026-->
+### 憑影リタニア —— Ariabl'eyeS 20th Mini Album<!-- 2026.10.25 -->
+<div class="table-wrapper" style="width:100%;overflow:visible;">
+<style>
+.tg  {border-collapse:collapse;border-spacing:0;}
+.tg td{border-color:black;border-style:solid;border-width:1px;font-family:"LXGW WenKai Screen" Arial, sans-serif;font-size:14px;
+  overflow:hidden;padding:5px 5px;word-break:normal;}
+.tg th{border-color:black;border-style:solid;border-width:1px;font-family:"LXGW WenKai Screen" Arial, sans-serif;font-size:14px;
+  font-weight:normal;overflow:hidden;padding:5px 5px;word-break:normal;}
+.tg .tg-81ec{background-color:#ffffff;border-color:#c0c0c0;text-align:center;vertical-align:top}
+.tg .tg-ruru{background-color:#ffffff;border-color:#c0c0c0;color:#e597b2;text-align:center;vertical-align:top}
+.tg .tg-4ipx{background-color:#ffffff;border-color:#c0c0c0;font-weight:bold;text-align:center;vertical-align:top}
+.tg .tg-515r{background-color:#ffffff;border-color:#c0c0c0;font-size:100%;text-align:center;vertical-align:top}
+.tg img {max-width:100%;height:auto;display:block;margin:auto;}
+/* 让表格缩放时居中 */
+.scale-table {
+  margin: 0 auto;
+  display: block;
+}
+</style>
 
+<table class="tg scale-table" style="table-layout: fixed; width: 800px"><colgroup>
+<col style="width: 127px">
+<col style="width: 64px">
+<col style="width: 50px">
+<col style="width: 108px">
+<col style="width: 65px">
+<col style="width: 142px">
+<col style="width: 244px">
+</colgroup>
+<thead>
+  <tr>
+    <th class="tg-4ipx" colspan="5">憑影リタニア</th>
+    <th class="tg-81ec" colspan="2">Ariabl'eyeS</th>
+  </tr></thead>
+<tbody>
+  <tr>
+    <td class="tg-81ec" colspan="5" rowspan="16"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/AriableyeS-20th.webp"  data-tilt data-tilt-max="5" alt="Image" width="400" height="400"></td>
+    <td class="tg-81ec">CD编号</td>
+    <td class="tg-81ec">ARS-063</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">日期</td>
+    <td class="tg-81ec">2026-10-25 (2026秋M3-58th)</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">价格</td>
+    <td class="tg-81ec">2000JPY (Event)</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">特设网站</td>
+    <td class="tg-81ec">http://ariableyes.com/ars063.html</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec" colspan="2">简介 / About</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec" colspan="2" rowspan="3">Ariabl'eyeS 20th Mini Album -Concept Series-</td>
+  </tr>
+  <tr>
+  </tr>
+  <tr>
+  </tr>
+  <tr>
+    <td class="tg-81ec" colspan="2">Credit / Staff</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Lyrics & Compose & Bass</td>
+    <td class="tg-81ec">リゼ</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Guest Musician</td>
+    <td class="tg-81ec">Chorus : 鈴葉ユミ<br>Guitar : 薫、よしださくら<br>Violin : Minori Okumura</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Narration(旁白)</td>
+    <td class="tg-81ec">Char</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Story</td>
+    <td class="tg-81ec">cofi</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Mixing & Mastering</td>
+    <td class="tg-81ec">薫</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Illustration</td>
+    <td class="tg-81ec">フルーツパンチ</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Design Works</td>
+    <td class="tg-81ec">二月ほづみ</td>
+  </tr>
+  <tr>
+    <td class="tg-515r" colspan="7">曲目 / Tracklist</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Tr.1</td>
+    <td class="tg-81ec" colspan="4">Prelude－Litania－</td>
+    <td class="tg-81ec" colspan="2">Compose:リゼ</td>
+  </tr>
+  <tr>
+    <td class="tg-ruru">Tr.2</td>
+    <td class="tg-ruru" colspan="4">覚醒のフィリア</td>
+    <td class="tg-ruru" colspan="2">Lyrics＆Compose:リゼ / Vocal:Ruru</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Tr.3</td>
+    <td class="tg-81ec" colspan="4">Entwined Deliverance</td>
+    <td class="tg-81ec" colspan="2">Lyrics＆Compose:リゼ / Vocal:Luna</td>
+  </tr>
+  <tr>
+    <td class="tg-ruru">Tr.4</td>
+    <td class="tg-ruru" colspan="4">滅悦の十字架</td>
+    <td class="tg-ruru" colspan="2">Lyrics＆Compose:リゼ / Vocal:Ruru, Luna</td>
+  </tr>
+  <tr>
+    <td class="tg-ruru">Tr.5</td>
+    <td class="tg-ruru" colspan="4">憑影リタニア</td>
+    <td class="tg-ruru" colspan="2">Lyrics＆Compose:リゼ / Vocal:Ruru</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Tr.6</td>
+    <td class="tg-81ec" colspan="4">Everlasting</td>
+    <td class="tg-81ec" colspan="2">Lyrics＆Compose:リゼ / Vocal:Risa Yuzuki</td>
+  </tr>
+</tbody></table>
+</div>
+
+### Heritage of Harvest —— Isle & Notes 2nd Mini Album<!-- 2026.10.25 -->
+<div class="table-wrapper" style="width:100%;overflow:visible;">
+<style>
+.tg  {border-collapse:collapse;border-spacing:0;}
+.tg td{border-color:black;border-style:solid;border-width:1px;font-family:"LXGW WenKai Screen" Arial, sans-serif;font-size:14px;
+  overflow:hidden;padding:5px 5px;word-break:normal;}
+.tg th{border-color:black;border-style:solid;border-width:1px;font-family:"LXGW WenKai Screen" Arial, sans-serif;font-size:14px;
+  font-weight:normal;overflow:hidden;padding:5px 5px;word-break:normal;}
+.tg .tg-81ec{background-color:#ffffff;border-color:#c0c0c0;text-align:center;vertical-align:top}
+.tg .tg-ruru{background-color:#ffffff;border-color:#c0c0c0;color:#e597b2;text-align:center;vertical-align:top}
+.tg .tg-4ipx{background-color:#ffffff;border-color:#c0c0c0;font-weight:bold;text-align:center;vertical-align:top}
+.tg .tg-515r{background-color:#ffffff;border-color:#c0c0c0;font-size:100%;text-align:center;vertical-align:top}
+.tg img {max-width:100%;height:auto;display:block;margin:auto;}
+/* 让表格缩放时居中 */
+.scale-table {
+  margin: 0 auto;
+  display: block;
+}
+</style>
+
+<table class="tg scale-table" style="table-layout: fixed; width: 800px"><colgroup>
+<col style="width: 127px">
+<col style="width: 64px">
+<col style="width: 50px">
+<col style="width: 108px">
+<col style="width: 65px">
+<col style="width: 142px">
+<col style="width: 244px">
+</colgroup>
+<thead>
+  <tr>
+    <th class="tg-4ipx" colspan="5">Heritage of Harvest</th>
+    <th class="tg-81ec" colspan="2">Isle & Notes</th>
+  </tr></thead>
+<tbody>
+  <tr>
+    <td class="tg-81ec" colspan="5" rowspan="15"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/Heritage_of_Harvest.webp" data-tilt data-tilt-max="5" alt="Image" width="400" height="400"></td>
+    <td class="tg-81ec">CD编号</td>
+    <td class="tg-81ec">xxxxxxx</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">日期</td>
+    <td class="tg-81ec">2026-10-25 (2026秋M3-58th)</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">价格</td>
+    <td class="tg-81ec">2000JPY (Event)</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">特设网站</td>
+    <td class="tg-81ec">https://isln-1002.pages.dev/</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec" colspan="2">简介 / About</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec" colspan="2" rowspan="3">少女は編纂する。枯れ落ちた秋の断章を愁う、物語ファンタジーアルバム。</td>
+  </tr>
+  <tr>
+  </tr>
+  <tr>
+  </tr>
+  <tr>
+    <td class="tg-81ec" colspan="2">Credit / Staff</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Music / Lyrics</td>
+    <td class="tg-81ec">mawari & Fty</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Guitar</td>
+    <td class="tg-81ec">シンナイコウジ & マドロミ</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Bass</td>
+    <td class="tg-81ec">ヲカシ</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Mix & Mastering</td>
+    <td class="tg-81ec">Isle & Notes</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Artwork</td>
+    <td class="tg-81ec">Ema3</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">XFD Movie</td>
+    <td class="tg-81ec">鳴宮ユキ</td>
+  </tr>
+  <tr>
+    <td class="tg-515r" colspan="7">曲目 / Tracklist</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Tr.1</td>
+    <td class="tg-81ec" colspan="4">琥珀標本のメモワール</td>
+    <td class="tg-81ec" colspan="2">Vocal:nayuta × 茶太</td>
+  </tr>
+  <tr>
+    <td class="tg-ruru">Tr.2</td>
+    <td class="tg-ruru" colspan="4">祝祭をあなたと</td>
+    <td class="tg-ruru" colspan="2">Vocal:るる</td>
+  </tr>
+  <tr>
+    <td class="tg-ruru">Tr.3</td>
+    <td class="tg-ruru" colspan="4">秋めく色彩論</td>
+    <td class="tg-ruru" colspan="2">Vocal:優莉 × るる</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Tr.4</td>
+    <td class="tg-81ec" colspan="4">ルスカの迷い子</td>
+    <td class="tg-81ec" colspan="2">Vocal:鈍色聴</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Tr.5</td>
+    <td class="tg-81ec" colspan="4">忘却のキャンバス</td>
+    <td class="tg-81ec" colspan="2">Vocal:六宮 × 水月茉莉</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Tr.6</td>
+    <td class="tg-81ec" colspan="4">夕凪より愛を込めて</td>
+    <td class="tg-81ec" colspan="2">Vocal:sola</td>
+  </tr>
+</tbody></table>
+</div>
+
+### Reminiscia —— Eresia Lily 1st album<!-- 2026.10.25 -->
+<div class="table-wrapper" style="width:100%;overflow:visible;">
+<style>
+.tg  {border-collapse:collapse;border-spacing:0;}
+.tg td{border-color:black;border-style:solid;border-width:1px;font-family:"LXGW WenKai Screen" Arial, sans-serif;font-size:14px;
+  overflow:hidden;padding:5px 5px;word-break:normal;}
+.tg th{border-color:black;border-style:solid;border-width:1px;font-family:"LXGW WenKai Screen" Arial, sans-serif;font-size:14px;
+  font-weight:normal;overflow:hidden;padding:5px 5px;word-break:normal;}
+.tg .tg-81ec{background-color:#ffffff;border-color:#c0c0c0;text-align:center;vertical-align:top}
+.tg .tg-ruru{background-color:#ffffff;border-color:#c0c0c0;color:#e597b2;text-align:center;vertical-align:top}
+.tg .tg-4ipx{background-color:#ffffff;border-color:#c0c0c0;font-weight:bold;text-align:center;vertical-align:top}
+.tg .tg-515r{background-color:#ffffff;border-color:#c0c0c0;font-size:100%;text-align:center;vertical-align:top}
+.tg img {max-width:100%;height:auto;display:block;margin:auto;}
+/* 让表格缩放时居中 */
+.scale-table {
+  margin: 0 auto;
+  display: block;
+}
+</style>
+
+<table class="tg scale-table" style="table-layout: fixed; width: 800px"><colgroup>
+<col style="width: 127px">
+<col style="width: 64px">
+<col style="width: 50px">
+<col style="width: 108px">
+<col style="width: 65px">
+<col style="width: 142px">
+<col style="width: 244px">
+</colgroup>
+<thead>
+  <tr>
+    <th class="tg-4ipx" colspan="5">Reminiscia</th>
+    <th class="tg-81ec" colspan="2">Eresia Lily</th>
+  </tr></thead>
+<tbody>
+  <tr>
+    <td class="tg-81ec" colspan="5" rowspan="14"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/Reminiscia.webp" data-tilt data-tilt-max="5" alt="Image" width="400" height="394"></td>
+    <td class="tg-81ec">CD编号</td>
+    <td class="tg-81ec">ERCD-01</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">日期</td>
+    <td class="tg-81ec">2026-10-25 (2026秋M3-58th)</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">价格</td>
+    <td class="tg-81ec">2000JPY (Event)</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">特设网站</td>
+    <td class="tg-81ec">https://reminiscia.pages.dev/</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec" colspan="2">简介 / About</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec" colspan="2" rowspan="3">mopi と マドロミ によるゴシックサークル。追憶をテーマとした物語音楽アルバム。</td>
+  </tr>
+  <tr>
+  </tr>
+  <tr>
+  </tr>
+  <tr>
+    <td class="tg-81ec" colspan="2">Credit / Staff</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Vocal Mix</td>
+    <td class="tg-81ec">うらる & バロン</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Vocal Edit (Tr.4)</td>
+    <td class="tg-81ec">Mesh</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Mastering</td>
+    <td class="tg-81ec">inariinori</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Illustration</td>
+    <td class="tg-81ec">Rato</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Design</td>
+    <td class="tg-81ec">Kyomu</td>
+  </tr>
+  <tr>
+    <td class="tg-515r" colspan="7">曲目 / Tracklist</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Tr.1</td>
+    <td class="tg-81ec" colspan="4">Reminiscia</td>
+    <td class="tg-81ec" colspan="2">Compose:mopi</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Tr.2</td>
+    <td class="tg-81ec" colspan="4">LOST REGALIA</td>
+    <td class="tg-81ec" colspan="2">Compose:マドロミ　Vocal:つぐ</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Tr.3</td>
+    <td class="tg-81ec" colspan="4">Myocerely</td>
+    <td class="tg-81ec" colspan="2">Compose:mopi　Vocal:藍月なくる</td>
+  </tr>
+  <tr>
+    <td class="tg-ruru">Tr.4</td>
+    <td class="tg-ruru" colspan="4">アポスタシー</td>
+    <td class="tg-ruru" colspan="2">Compose:mopi　Vocal:るる</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Tr.5</td>
+    <td class="tg-81ec" colspan="4">ひとくち</td>
+    <td class="tg-81ec" colspan="2">Compose:マドロミ　Vocal:月乃　Piano:maigo</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Tr.6</td>
+    <td class="tg-81ec" colspan="4">メルフィリア</td>
+    <td class="tg-81ec" colspan="2">Compose:mopi　Vocal:SHIKI</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Tr.7</td>
+    <td class="tg-81ec" colspan="4">おとぎ話にさよなら</td>
+    <td class="tg-81ec" colspan="2">Compose:マドロミ　Vocal:みそらみみ</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Tr.8</td>
+    <td class="tg-81ec" colspan="4">Remember</td>
+    <td class="tg-81ec" colspan="2">Compose:マドロミ</td>
+  </tr>
+</tbody></table>
+</div>
+
+### VIOLAINE —— Unitone-Project Remulia 6th Act<!-- 2026.10.25 -->
+<div class="table-wrapper" style="width:100%;overflow:visible;">
+<style>
+.tg  {border-collapse:collapse;border-spacing:0;}
+.tg td{border-color:black;border-style:solid;border-width:1px;font-family:"LXGW WenKai Screen" Arial, sans-serif;font-size:14px;
+  overflow:hidden;padding:5px 5px;word-break:normal;}
+.tg th{border-color:black;border-style:solid;border-width:1px;font-family:"LXGW WenKai Screen" Arial, sans-serif;font-size:14px;
+  font-weight:normal;overflow:hidden;padding:5px 5px;word-break:normal;}
+.tg .tg-81ec{background-color:#ffffff;border-color:#c0c0c0;text-align:center;vertical-align:top}
+.tg .tg-ruru{background-color:#ffffff;border-color:#c0c0c0;color:#e597b2;text-align:center;vertical-align:top}
+.tg .tg-4ipx{background-color:#ffffff;border-color:#c0c0c0;font-weight:bold;text-align:center;vertical-align:top}
+.tg .tg-515r{background-color:#ffffff;border-color:#c0c0c0;font-size:100%;text-align:center;vertical-align:top}
+.tg img {max-width:100%;height:auto;display:block;margin:auto;}
+/* 让表格缩放时居中 */
+.scale-table {
+  margin: 0 auto;
+  display: block;
+}
+</style>
+
+<table class="tg scale-table" style="table-layout: fixed; width: 800px"><colgroup>
+<col style="width: 127px">
+<col style="width: 64px">
+<col style="width: 50px">
+<col style="width: 108px">
+<col style="width: 65px">
+<col style="width: 142px">
+<col style="width: 244px">
+</colgroup>
+<thead>
+  <tr>
+    <th class="tg-4ipx" colspan="5">VIOLAINE</th>
+    <th class="tg-81ec" colspan="2">Unitone</th>
+  </tr></thead>
+<tbody>
+  <tr>
+    <td class="tg-81ec" colspan="5" rowspan="13"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/violaine.webp" data-tilt data-tilt-max="5" alt="Image" width="400" height="400"></td>
+    <td class="tg-81ec">CD编号</td>
+    <td class="tg-81ec">UTCD-043</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">日期</td>
+    <td class="tg-81ec">2026-10-25 (2026秋M3-58th)</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">价格</td>
+    <td class="tg-81ec">2000JPY (Shop)</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">特设网站</td>
+    <td class="tg-81ec">https://unitone.fm/violaine/</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec" colspan="2">简介 / About</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec" colspan="2" rowspan="3">satella による全5曲のアルバム<br>In Falsus、maimai でらっくす へ提供した楽曲も収録</td>
+  </tr>
+  <tr>
+  </tr>
+  <tr>
+  </tr>
+  <tr>
+    <td class="tg-81ec" colspan="2">Credit / Staff</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Produce</td>
+    <td class="tg-81ec">satella</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Illustrator</td>
+    <td class="tg-81ec">魔界の住民、hinayuri</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Designer</td>
+    <td class="tg-81ec">菅原ヒロト</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Mastering</td>
+    <td class="tg-81ec">aran</td>
+  </tr>
+  <tr>
+    <td class="tg-515r" colspan="7">曲目 / Tracklist</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Tr.1</td>
+    <td class="tg-81ec" colspan="4">Danse Macabre</td>
+    <td class="tg-81ec" colspan="2">satella feat.Pernelle.</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Tr.2</td>
+    <td class="tg-81ec" colspan="4">Re:PRISE</td>
+    <td class="tg-81ec" colspan="2">satella feat.棗いつき</td>
+  </tr>
+  <tr>
+    <td class="tg-ruru">Tr.3</td>
+    <td class="tg-ruru" colspan="4">Re:MEMBER</td>
+    <td class="tg-ruru" colspan="2">satella feat.るる</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Tr.4</td>
+    <td class="tg-81ec" colspan="4">Altered Edge</td>
+    <td class="tg-81ec" colspan="2">satella</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Tr.5</td>
+    <td class="tg-81ec" colspan="4">華天月兎</td>
+    <td class="tg-81ec" colspan="2">satella feat.Risa Yuzuki</td>
+  </tr>
+</tbody></table>
+</div>
+
+### Aqua, Soda, "Rainy" —— Amenochi Hare。 6th CD<!-- 2026.10.25 -->
+<div class="table-wrapper" style="width:100%;overflow:visible;">
+<style>
+.tg  {border-collapse:collapse;border-spacing:0;}
+.tg td{border-color:black;border-style:solid;border-width:1px;font-family:"LXGW WenKai Screen" Arial, sans-serif;font-size:14px;
+  overflow:hidden;padding:5px 5px;word-break:normal;}
+.tg th{border-color:black;border-style:solid;border-width:1px;font-family:"LXGW WenKai Screen" Arial, sans-serif;font-size:14px;
+  font-weight:normal;overflow:hidden;padding:5px 5px;word-break:normal;}
+.tg .tg-81ec{background-color:#ffffff;border-color:#c0c0c0;text-align:center;vertical-align:top}
+.tg .tg-ruru{background-color:#ffffff;border-color:#c0c0c0;color:#e597b2;text-align:center;vertical-align:top}
+.tg .tg-4ipx{background-color:#ffffff;border-color:#c0c0c0;font-weight:bold;text-align:center;vertical-align:top}
+.tg .tg-515r{background-color:#ffffff;border-color:#c0c0c0;font-size:100%;text-align:center;vertical-align:top}
+.tg img {max-width:100%;height:auto;display:block;margin:auto;}
+/* 让表格缩放时居中 */
+.scale-table {
+  margin: 0 auto;
+  display: block;
+}
+</style>
+
+<table class="tg scale-table" style="table-layout: fixed; width: 800px"><colgroup>
+<col style="width: 127px">
+<col style="width: 64px">
+<col style="width: 50px">
+<col style="width: 108px">
+<col style="width: 65px">
+<col style="width: 142px">
+<col style="width: 244px">
+</colgroup>
+<thead>
+  <tr>
+    <th class="tg-4ipx" colspan="5">Aqua, Soda, "Rainy"</th>
+    <th class="tg-81ec" colspan="2">Amenochi Hare。</th>
+  </tr></thead>
+<tbody>
+  <tr>
+    <td class="tg-81ec" colspan="5" rowspan="12"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/Aqua,Soda,Rainy.webp" data-tilt data-tilt-max="5" alt="Image" width="400" height="400"></td>
+    <td class="tg-81ec">CD编号</td>
+    <td class="tg-81ec">—</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">日期</td>
+    <td class="tg-81ec">2026-10-25 (2026秋M3-58th)</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">价格</td>
+    <td class="tg-81ec">1000JPY</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">特设网站</td>
+    <td class="tg-81ec">https://linkco.re/V0y1BqBd</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec" colspan="2">简介 / About</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec" colspan="2" rowspan="3">Aqua, Soda, "Rainy" <br>—— Amenochi Hare。 6th CD</td>
+  </tr>
+  <tr>
+  </tr>
+  <tr>
+  </tr>
+  <tr>
+    <td class="tg-81ec" colspan="2">Credit / Staff</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Lyrics ＆ Compose</td>
+    <td class="tg-81ec">櫻澤ヒカル</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Vocal</td>
+    <td class="tg-81ec">るる</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Programming</td>
+    <td class="tg-81ec">櫻澤ヒカル</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec" colspan="7">曲目 / Tracklist</td>
+  </tr>
+  <tr>
+    <td class="tg-ruru">Tr.1</td>
+    <td class="tg-ruru" colspan="4">エンドロールレイニー (feat. るる)</td>
+    <td class="tg-ruru" colspan="2">Lyrics ＆ Music：櫻澤ヒカル / Vocal：るる</td>
+  </tr>
+  <tr>
+    <td class="tg-ruru">Tr.2</td>
+    <td class="tg-ruru" colspan="4">午後、雨音とソーダ。 (feat. るる)</td>
+    <td class="tg-ruru" colspan="2">Lyrics ＆ Music：櫻澤ヒカル / Vocal：るる</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Tr.3</td>
+    <td class="tg-81ec" colspan="4">エンドロールレイニー (Instrumental)</td>
+    <td class="tg-81ec" colspan="2">Compose：櫻澤ヒカル</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Tr.4</td>
+    <td class="tg-81ec" colspan="4">午後、雨音とソーダ。 (Instrumental)</td>
+    <td class="tg-81ec" colspan="2">Compose：櫻澤ヒカル</td>
+  </tr>
+</tbody></table>
+</div>
+
+### Pivot SYNDROME —— 月城紅葉 2nd Album<!-- 2026.10.25 -->
+<div class="table-wrapper" style="width:100%;overflow:visible;">
+<style>
+.tg  {border-collapse:collapse;border-spacing:0;}
+.tg td{border-color:black;border-style:solid;border-width:1px;font-family:"LXGW WenKai Screen" Arial, sans-serif;font-size:14px;
+  overflow:hidden;padding:5px 5px;word-break:normal;}
+.tg th{border-color:black;border-style:solid;border-width:1px;font-family:"LXGW WenKai Screen" Arial, sans-serif;font-size:14px;
+  font-weight:normal;overflow:hidden;padding:5px 5px;word-break:normal;}
+.tg .tg-81ec{background-color:#ffffff;border-color:#c0c0c0;text-align:center;vertical-align:top}
+.tg .tg-ruru{background-color:#ffffff;border-color:#c0c0c0;color:#e597b2;text-align:center;vertical-align:top}
+.tg .tg-4ipx{background-color:#ffffff;border-color:#c0c0c0;font-weight:bold;text-align:center;vertical-align:top}
+.tg .tg-515r{background-color:#ffffff;border-color:#c0c0c0;font-size:100%;text-align:center;vertical-align:top}
+.tg img {max-width:100%;height:auto;display:block;margin:auto;}
+/* 让表格缩放时居中 */
+.scale-table {
+  margin: 0 auto;
+  display: block;
+}
+</style>
+
+<table class="tg scale-table" style="table-layout: fixed; width: 800px"><colgroup>
+<col style="width: 127px">
+<col style="width: 64px">
+<col style="width: 50px">
+<col style="width: 108px">
+<col style="width: 65px">
+<col style="width: 142px">
+<col style="width: 244px">
+</colgroup>
+<thead>
+  <tr>
+    <th class="tg-4ipx" colspan="5">Pivot SYNDROME</th>
+    <th class="tg-81ec" colspan="2">月城紅葉</th>
+  </tr></thead>
+<tbody>
+  <tr>
+    <td class="tg-81ec" colspan="5" rowspan="15"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/Pivot_SYNDROME.webp"  data-tilt data-tilt-max="5" alt="Image" width="400" height="400"></td>
+    <td class="tg-81ec">CD编号</td>
+    <td class="tg-81ec">—</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">日期</td>
+    <td class="tg-81ec">2026-10-25 (2026秋M3-58th)</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">价格</td>
+    <td class="tg-81ec">3000JPY (Event)</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">特设网站</td>
+    <td class="tg-81ec">http://m3autumn2026.maplemoon-records.com/</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec" colspan="2">简介 / About</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec" colspan="2" rowspan="3">「目まぐるしく変わっていく日々の中で、変わらない、大切なもの。」</td>
+  </tr>
+  <tr>
+  </tr>
+  <tr>
+  </tr>
+  <tr>
+    <td class="tg-81ec" colspan="2">Credit / Staff</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Music & Produce</td>
+    <td class="tg-81ec">月城紅葉</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Mastering</td>
+    <td class="tg-81ec">Kocyamarü</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Illustration</td>
+    <td class="tg-81ec">葉月透</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Design</td>
+    <td class="tg-81ec">しょうぽん</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Promotion</td>
+    <td class="tg-81ec">金田泰仁</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Label</td>
+    <td class="tg-81ec">Maplemoon Records</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec" colspan="7">曲目 / Tracklist</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Tr.1</td>
+    <td class="tg-81ec" colspan="4">Prologue_00</td>
+    <td class="tg-81ec" colspan="2">Vocal：月音</td>
+  </tr>
+  <tr>
+    <td class="tg-ruru">Tr.2</td>
+    <td class="tg-ruru" colspan="4">Chasing the Blue</td>
+    <td class="tg-ruru" colspan="2">Vocal：るる</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Tr.3</td>
+    <td class="tg-81ec" colspan="4">Taste of Love</td>
+    <td class="tg-81ec" colspan="2">Vocal：月音</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Tr.4</td>
+    <td class="tg-81ec" colspan="4">Scenic Route</td>
+    <td class="tg-81ec" colspan="2">Vocal：咲良ゆの / Arrangement：Ray_Oh</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Tr.5</td>
+    <td class="tg-81ec" colspan="4">Sunshine Drivin'</td>
+    <td class="tg-81ec" colspan="2"></td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Tr.6</td>
+    <td class="tg-81ec" colspan="4">AFTER EIGHT</td>
+    <td class="tg-81ec" colspan="2">Vocal：鈴湯<br>Guitar：Hiroto Endo / Saxophone：嶋根颯太</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Tr.7</td>
+    <td class="tg-81ec" colspan="4">Dream Continuum</td>
+    <td class="tg-81ec" colspan="2">Vocal：BΣretta Crossrain / Mix Assist：
+黒衣音波</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Tr.8</td>
+    <td class="tg-81ec" colspan="4">ジェラシーは敗北宣言</td>
+    <td class="tg-81ec" colspan="2">Vocal：月乃</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Tr.9</td>
+    <td class="tg-81ec" colspan="4">Last Month, Last Night</td>
+    <td class="tg-81ec" colspan="2">Vocal：月乃 & 月斗</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Tr.10</td>
+    <td class="tg-81ec" colspan="4">Reminiscence</td>
+    <td class="tg-81ec" colspan="2">Vocal：みたかりん / Mix Assist：
+黒衣音波</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Tr.11</td>
+    <td class="tg-81ec" colspan="4">Making My Way</td>
+    <td class="tg-81ec" colspan="2">Vocal：月音</td>
+  </tr>
+</tbody></table>
+</div>
+
+### Explorer —— Wakuwaku Miwaku<!-- 2026.10.25 -->
+<div class="table-wrapper" style="width:100%;overflow:visible;">
+<style>
+.tg  {border-collapse:collapse;border-spacing:0;}
+.tg td{border-color:black;border-style:solid;border-width:1px;font-family:"LXGW WenKai Screen" Arial, sans-serif;font-size:14px;
+  overflow:hidden;padding:5px 5px;word-break:normal;}
+.tg th{border-color:black;border-style:solid;border-width:1px;font-family:"LXGW WenKai Screen" Arial, sans-serif;font-size:14px;
+  font-weight:normal;overflow:hidden;padding:5px 5px;word-break:normal;}
+.tg .tg-81ec{background-color:#ffffff;border-color:#c0c0c0;text-align:center;vertical-align:top}
+.tg .tg-ruru{background-color:#ffffff;border-color:#c0c0c0;color:#e597b2;text-align:center;vertical-align:top}
+.tg .tg-4ipx{background-color:#ffffff;border-color:#c0c0c0;font-weight:bold;text-align:center;vertical-align:top}
+.tg .tg-515r{background-color:#ffffff;border-color:#c0c0c0;font-size:100%;text-align:center;vertical-align:top}
+.tg img {max-width:100%;height:auto;display:block;margin:auto;}
+/* 让表格缩放时居中 */
+.scale-table {
+  margin: 0 auto;
+  display: block;
+}
+</style>
+
+<table class="tg scale-table" style="table-layout: fixed; width: 800px"><colgroup>
+<col style="width: 127px">
+<col style="width: 64px">
+<col style="width: 50px">
+<col style="width: 108px">
+<col style="width: 65px">
+<col style="width: 142px">
+<col style="width: 244px">
+</colgroup>
+<thead>
+  <tr>
+    <th class="tg-4ipx" colspan="5">Explorer</th>
+    <th class="tg-81ec" colspan="2">Wakuwaku Miwaku</th>
+  </tr></thead>
+<tbody>
+  <tr>
+    <td class="tg-81ec" colspan="5" rowspan="10"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/Explorer.webp"  data-tilt data-tilt-max="5" alt="Image" width="400" height="400"></td>
+    <td class="tg-81ec">CD编号</td>
+    <td class="tg-81ec">wkwk-022</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">日期</td>
+    <td class="tg-81ec">2026-10-25 (2026秋M3-58th)</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">价格</td>
+    <td class="tg-81ec">1000JPY (BOOTH)</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">BOOTH网站</td>
+    <td class="tg-81ec">https://fascinationbox.booth.pm/items/9060306</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec" colspan="2">简介 / About</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec" colspan="2" rowspan="3">Wakuwaku Miwaku の M3-2026秋 新譜「Explorer」</td>
+  </tr>
+  <tr>
+  </tr>
+  <tr>
+  </tr>
+  <tr>
+    <td class="tg-81ec" colspan="2">Credit / Staff</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Music & Lyrics</td>
+    <td class="tg-81ec">Wakuwaku Miwaku</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec" colspan="7">曲目 / Tracklist</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Tr.1</td>
+    <td class="tg-81ec" colspan="4">Brilliance
+  </td>
+    <td class="tg-81ec" colspan="2">Vocal：れりす</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Tr.2</td>
+    <td class="tg-81ec" colspan="4">Autumn Foliage</td>
+    <td class="tg-81ec" colspan="2">Vocal：水魚みいむ</td>
+  </tr>
+  <tr>
+    <td class="tg-ruru">Tr.3</td>
+    <td class="tg-ruru" colspan="4">Lycoris</td>
+    <td class="tg-ruru" colspan="2">Vocal：るる</td>
+  </tr>
+</tbody></table>
+</div>
+
+### スタートしたらあっちゅーま！ —— 薄明生徒会 2nd mini album<!-- 2026.04.26 -->
+<div class="table-wrapper" style="width:100%;overflow:visible;">
+<style>
+.tg  {border-collapse:collapse;border-spacing:0;}
+.tg td{border-color:black;border-style:solid;border-width:1px;font-family:"LXGW WenKai Screen" Arial, sans-serif;font-size:14px;
+  overflow:hidden;padding:5px 5px;word-break:normal;}
+.tg th{border-color:black;border-style:solid;border-width:1px;font-family:"LXGW WenKai Screen" Arial, sans-serif;font-size:14px;
+  font-weight:normal;overflow:hidden;padding:5px 5px;word-break:normal;}
+.tg .tg-81ec{background-color:#ffffff;border-color:#c0c0c0;text-align:center;vertical-align:top}
+.tg .tg-80ec{background-color:#ffffff;border-color:#c0c0c0;font-size:80%;text-align:center;vertical-align:top}
+.tg .tg-ruru{background-color:#ffffff;border-color:#c0c0c0;color:#e597b2;text-align:center;vertical-align:top}
+.tg .tg-4ipx{background-color:#ffffff;border-color:#c0c0c0;font-weight:bold;text-align:center;vertical-align:top}
+.tg .tg-515r{background-color:#ffffff;border-color:#c0c0c0;font-size:100%;text-align:center;vertical-align:top}
+.tg img {max-width:100%;height:auto;display:block;margin:auto;}
+/* 让表格缩放时居中 */
+.scale-table {
+  margin: 0 auto;
+  display: block;
+}
+</style>
+
+<table class="tg scale-table" style="table-layout: fixed; width: 800px"><colgroup>
+<col style="width: 127px">
+<col style="width: 64px">
+<col style="width: 50px">
+<col style="width: 108px">
+<col style="width: 65px">
+<col style="width: 142px">
+<col style="width: 244px">
+</colgroup>
+<thead>
+  <tr>
+    <th class="tg-4ipx" colspan="5">スタートしたらあっちゅーま！</th>
+    <th class="tg-81ec" colspan="2">薄明生徒会</th>
+  </tr></thead>
+<tbody>
+  <tr>
+    <td class="tg-81ec" colspan="5" rowspan="14"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/スタートしたらあっちゅーま！.webp"  data-tilt data-tilt-max="5" alt="Image" width="400" height="400"></td>
+    <td class="tg-81ec">CD编号</td>
+    <td class="tg-81ec">—</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">日期</td>
+    <td class="tg-81ec">2026-04-26 (2026春M3-57th)</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">价格</td>
+    <td class="tg-81ec">2000JPY (Event)</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">特设网站</td>
+    <td class="tg-81ec">https://attyuma.netlify.app/</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec" colspan="2">简介 / About</td>
+  </tr>
+  <tr>
+    <td class="tg-80ec" colspan="2" rowspan="3">生徒から寄せられる様々な問題を解決する組織、生徒会執行部。<br>現在の構成は「生徒会長･月乃」「副会長･つぐ」「書記･るる」の3名。<br>今日も様々な悩みが目安箱に投函される。内容は、体育祭への熱い想い・テスト前の勉強方法・犬が校内に迷い込んでいると様々…。中には、ものすごくへんてこな内容も。<br>今日も学園の平和のため、私たちは歌います！</td>
+  </tr>
+  <tr>
+  </tr>
+  <tr>
+  </tr>
+  <tr>
+    <td class="tg-81ec" colspan="2">Credit / Staff</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Produce ＆ Vocal</td>
+    <td class="tg-81ec">月乃 & つぐ & るる</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Mastering</td>
+    <td class="tg-81ec">さぶろう</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Jacket Illust</td>
+    <td class="tg-81ec">くへん</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Design</td>
+    <td class="tg-81ec">花杜ゆのき</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">XFD</td>
+    <td class="tg-81ec">鳴宮ユキ</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec" colspan="7">曲目 / Tracklist</td>
+  </tr>
+  <tr>
+    <td class="tg-ruru">Tr.1</td>
+    <td class="tg-ruru" colspan="4">スタートしたらあっちゅーま！</td>
+    <td class="tg-ruru" colspan="2">Music & Lyric：Kijibato</td>
+  </tr>
+  <tr>
+    <td class="tg-ruru">Tr.2</td>
+    <td class="tg-ruru" colspan="4">Equation</td>
+    <td class="tg-ruru" colspan="2">Music & Lyric：ckwa</td>
+  </tr>
+  <tr>
+    <td class="tg-ruru">Tr.3</td>
+    <td class="tg-ruru" colspan="4">ワンダフル！ウィッシュ！</td>
+    <td class="tg-ruru" colspan="2">Music & Lyric：市瀬るぽ / Guitar：C'Na / Mix：妃舞ゆにこ</td>
+  </tr>
+  <tr>
+    <td class="tg-ruru">Tr.4</td>
+    <td class="tg-ruru" colspan="4">薄明高校校歌</td>
+    <td class="tg-ruru" colspan="2">Music：Akki</td>
+  </tr>
+</tbody></table>
+</div>
+
+---------------------------------------------------------------------------------------
+
+## 2025年<!-- 合作作品 2025-->
 ### 崩壊の美学 —— Ariabl'eyeS -osu!China LAN 2025-<!-- 2025.11.17 -->
 <div class="table-wrapper" style="width:100%;overflow:visible;">
 <style>
@@ -1605,7 +2682,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
 </tbody></table>
 </div>
 
-### Twilight Ribbon——1st mini album<!-- 2025.04.27 -->
+### Twilight Ribbon——薄明生徒会 1st mini album<!-- 2025.04.27 -->
 <div class="table-wrapper" style="width:100%;overflow:visible;">
 <style>
 .tg  {border-collapse:collapse;border-spacing:0;}
@@ -1908,15 +2985,15 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
     <td class="tg-81ec" colspan="2">Credit / Staff</td>
   </tr>
   <tr>
-    <td class="tg-81ec">Music &amp; Lyrics</td>
-    <td class="tg-81ec">mawari & Fty</td>
+    <td class="tg-81ec">Music & Lyrics</td>
+    <td class="tg-81ec">mawari / Fty</td>
   </tr>
   <tr>
     <td class="tg-81ec">Chorus</td>
     <td class="tg-81ec">エルム凪</td>
   </tr>
   <tr>
-    <td class="tg-81ec">Guitar/Bass</td>
+    <td class="tg-81ec">Guitar / Bass</td>
     <td class="tg-81ec">マドロミ</td>
   </tr>
   <tr>
