@@ -50,6 +50,12 @@ const groups: { year: number; posts: typeof posts }[] = (() => {
 		{},
 	);
 
+	for (const yearPosts of Object.values(groupedPosts)) {
+		yearPosts.sort(
+			(a, b) => b.data.published.getTime() - a.data.published.getTime(),
+		);
+	}
+
 	// convert the object to an array
 	const groupedPostsArray = Object.keys(groupedPosts).map((key) => ({
 		year: Number.parseInt(key),
