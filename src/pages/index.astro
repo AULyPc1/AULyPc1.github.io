@@ -1,7 +1,7 @@
 ---
 import MainGridLayout from "../layouts/MainGridLayout.astro";
 
-import { getEntry } from "astro:content";
+import { getEntry, render } from "astro:content";
 import { ARTWORK, siteConfig } from "@/config";
 import HomeBlogs from "@components/HomeBlogs.astro";
 import HomeGallery from "@components/HomeGallery.astro";
@@ -10,7 +10,10 @@ import Markdown from "@components/misc/Markdown.astro";
 import { getSortedPosts } from "@utils/content-utils";
 const homePost = await getEntry("spec", "home");
 
-const { Content } = await homePost.render();
+if (!homePost) {
+	throw new Error('Missing "spec/home" content entry.');
+}
+const { Content } = await render(homePost);
 
 let Arts = await getSortedPosts();
 Arts = Arts.filter(

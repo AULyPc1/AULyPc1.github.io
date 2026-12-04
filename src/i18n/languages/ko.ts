@@ -37,4 +37,6 @@ export const ko: Translation = {
 	[Key.license]: "라이선스",
 	[Key.series]: "시리즈", // 系列
 	[Key.friends]: "친구", // 友链
+	[Key.gallery]: "사진",
+	[Key.blogs]: "블로그",
 };

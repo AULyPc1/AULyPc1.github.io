@@ -37,4 +37,6 @@ export const th: Translation = {
 	[Key.license]: "สัญญาอนุญาต",
 	[Key.friends]: "เพื่อน" /*友链 */,
 	[Key.series]: "ซีรีส์" /*系列 */,
+	[Key.gallery]: "แกลเลอรี",
+	[Key.blogs]: "บล็อก",
 };

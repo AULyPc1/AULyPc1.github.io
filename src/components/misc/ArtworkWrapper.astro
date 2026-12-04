@@ -19,9 +19,10 @@ const isLocal = !(
   src.startsWith('data:')
 )
 
+let img: ImageMetadata | undefined
+
 // TODO temporary workaround for images dynamic import
 // https://github.com/withastro/astro/issues/3373
-let img
 if (isLocal) {
   const files = import.meta.glob<ImageMetadata>('../../**', {
     import: 'default',
@@ -30,12 +31,16 @@ if (isLocal) {
   let normalizedPath = path
     .normalize(path.join('../../', basePath, src))
     .replace(/\\/g, '/')
-  img = await files[normalizedPath]()
+  const loadImage = files[normalizedPath]
+  if (!loadImage) {
+    throw new Error(`Image file not found: ${normalizedPath}`)
+  }
+  img = await loadImage()
 }
 ---
 <div class:list={[className, 'overflow-hidden relative']}>
     <div class="transition absolute inset-0 dark:bg-black/10 bg-opacity-50 pointer-events-none"></div>
-    {isLocal && <Image src={img} alt={alt || ""} class="w-auto h-auto max-h-screen object-center object-cover mx-auto" />}
+    {isLocal && img && <Image src={img} alt={alt || ""} class="w-auto h-auto max-h-screen object-center object-cover mx-auto" />}
     {!isLocal && <img src={src} alt={alt || ""} class="w-auto h-auto max-h-screen object-center object-cover mx-auto" />}
 </div>
 

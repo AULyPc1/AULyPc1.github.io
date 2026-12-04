@@ -1,4 +1,5 @@
 import { getCollection } from "astro:content";
+import type { CollectionEntry } from "astro:content";
 import I18nKey from "@i18n/i18nKey";
 import { i18n } from "@i18n/translation";
 
@@ -8,9 +9,21 @@ export async function getSortedPosts() {
 	});
 
 	const sorted = allBlogPosts.sort((a, b) => {
-		const dateA = new Date(a.data.published);
-		const dateB = new Date(b.data.published);
-		return dateA > dateB ? -1 : 1;
+		// 本次更改：按发布时间与更新时间中较晚的日期排序，让更新过的文章重新靠前。
+		const dateA = Math.max(
+			a.data.published.getTime(),
+			a.data.updated?.getTime() ?? 0,
+		);
+		const dateB = Math.max(
+			b.data.published.getTime(),
+			b.data.updated?.getTime() ?? 0,
+		);
+		return dateB - dateA;
+
+		// 旧排序：仅按发布时间排序。
+		// const dateA = new Date(a.data.published);
+		// const dateB = new Date(b.data.published);
+		// return dateA > dateB ? -1 : 1;
 	});
 
 	for (let i = 1; i < sorted.length; i++) {
@@ -86,17 +99,17 @@ export async function getCategoryList(): Promise<Category[]> {
 /*系列 */
 export async function getPostSeries(
 	seriesName: string,
-): Promise<{ body: string; data: BlogPostData; slug: string }[]> {
-	const posts = (await getCollection("posts", ({ data }) => {
+): Promise<CollectionEntry<"posts">[]> {
+	const posts = await getCollection<"posts">("posts", ({ data }) => {
 		return (
 			(import.meta.env.PROD ? data.draft !== true : true) &&
 			data.series === seriesName
 		);
-	})) as unknown as { body: string; data: BlogPostData; slug: string }[];
+	});
 
 	posts.sort((a, b) => {
-		const dateA = new Date(a.data.published);
-		const dateB = new Date(b.data.published);
+		const dateA = a.data.published.getTime();
+		const dateB = b.data.published.getTime();
 		return dateA > dateB ? 1 : -1;
 	});
 

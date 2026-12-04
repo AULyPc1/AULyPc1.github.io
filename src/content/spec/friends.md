@@ -18,7 +18,8 @@
 > 
 > [咸鱼小窝](https://qqquq.com)（站点跳转不正确）  
 > [LYEy_isine个人博客](https://caiyifeng.top/)  
-> 
+> [Snowball_233's Blog](https://blog.qwq.my/)  
+> [RimieLab](https://blog.rimrose.top/)  
 
 <!--
 
@@ -33,5 +34,17 @@
 		imgurl: "https://caiyifeng.top/avatar.webp",
 		desc: "花海无一日，少年踏自来",
 		siteurl: "https://caiyifeng.top/",
+	},
+	{
+		title: "Snowball_233's Blog",
+		imgurl: "https://avatars.githubusercontent.com/u/97330394?v=4",
+		desc: "Snowball_233's Personal Blog",
+		siteurl: "https://blog.qwq.my/",
+	},
+	{
+		title: "RimieLab",
+		imgurl: "https://img.rimrose.work/favicon.png",
+		desc: "We are all in the gutter, but some of us are looking at the stars.",
+		siteurl: "https://blog.rimrose.top/",
 	},
 -->
