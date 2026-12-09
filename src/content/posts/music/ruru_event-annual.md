@@ -127,7 +127,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   </tr></thead>
 <tbody>
   <tr>
-    <td class="tg-81ec" colspan="5" rowspan="14"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/%E6%9C%88%E3%81%AB%E5%8F%A2%E9%9B%B2%E3%80%81%E8%8A%B1%E5%90%B9%E9%9B%AA.webp"  data-tilt data-tilt-max="5" alt="Image" width="400" height="400"></td>
+    <td class="tg-81ec" colspan="5" rowspan="14" style="vertical-align:middle;text-align:center"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/%E6%9C%88%E3%81%AB%E5%8F%A2%E9%9B%B2%E3%80%81%E8%8A%B1%E5%90%B9%E9%9B%AA.webp"  data-tilt data-tilt-max="5" alt="Image" width="400" height="400" style="display:block;max-width:100%;height:auto;margin:auto"></td>
     <td class="tg-81ec">CD编号</td>
     <td class="tg-81ec">RURU-0005</td>
   </tr>
@@ -214,6 +214,109 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
 
 ---------------------------------------------------------------------------------------
 
+### Alternate Train——New Single<!-- 2026.06.14 in 音けっと -->
+<div class="table-wrapper" style="width:100%;overflow:visible;">
+<style>
+.tg  {border-collapse:collapse;border-spacing:0;}
+.tg td{border-color:black;border-style:solid;border-width:1px;font-family:"LXGW WenKai Screen" Arial, sans-serif;font-size:14px;
+  overflow:hidden;padding:5px 5px;word-break:normal;}
+.tg th{border-color:black;border-style:solid;border-width:1px;font-family:"LXGW WenKai Screen" Arial, sans-serif;font-size:14px;
+  font-weight:normal;overflow:hidden;padding:5px 5px;word-break:normal;}
+.tg .tg-81ec{background-color:#ffffff;border-color:#c0c0c0;text-align:center;vertical-align:top}
+.tg .tg-80ec{background-color:#ffffff;border-color:#c0c0c0;font-size:80%;text-align:center;vertical-align:top}
+.tg td.tg-about-text{font-size:80%;line-height:1.2}
+.tg .tg-ruru{background-color:#ffffff;border-color:#c0c0c0;color:#e597b2;text-align:center;vertical-align:top}
+.tg .tg-4ipx{background-color:#ffffff;border-color:#c0c0c0;font-weight:bold;text-align:center;vertical-align:top}
+.tg .tg-515r{background-color:#ffffff;border-color:#c0c0c0;font-size:100%;text-align:center;vertical-align:top}
+.tg img {max-width:100%;height:auto;display:block;margin:auto;}
+/* 让表格缩放时居中 */
+.scale-table {
+  margin: 0 auto;
+  display: block;
+}
+</style>
+<table class="tg scale-table" style="table-layout: fixed; width: 800px"><colgroup>
+<col style="width: 127px">
+<col style="width: 64px">
+<col style="width: 50px">
+<col style="width: 108px">
+<col style="width: 65px">
+<col style="width: 142px">
+<col style="width: 244px">
+</colgroup>
+<thead>
+  <tr>
+    <th class="tg-4ipx" colspan="5">Alternate Train</th>
+    <th class="tg-81ec" colspan="2">るるの郵便屋さん -Ruru's Post Office</th>
+  </tr></thead>
+<tbody>
+  <tr>
+    <td class="tg-81ec" colspan="5" rowspan="13" style="vertical-align:middle;text-align:center"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/Alternate_Train.webp"  data-tilt data-tilt-max="5" alt="Image" width="400" height="400" style="display:block;max-width:100%;height:auto;margin:auto"></td>
+    <td class="tg-81ec">DL Card</td>
+    <td class="tg-81ec">-</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">日期</td>
+    <td class="tg-81ec">2026-06-14<br>(音けっと第10楽章は2026)</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">价格</td>
+    <td class="tg-81ec">500JPY (Event)<br>750JPY (Shop)</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">特设网站</td>
+    <td class="tg-81ec">https://rull0ll.wixsite.com/alternatetrain/</td>
+  </tr>
+  <tr>
+  </tr>
+  <tr>
+  </tr>
+  <tr>
+    <td class="tg-81ec" colspan="2">Credit / Staff</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Music & Lyrics</td>
+    <td class="tg-81ec">けーえぬP</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Mix & Mastering</td>
+    <td class="tg-81ec">Dios / シグナルP</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Jacket Illust</td>
+    <td class="tg-81ec">Spe</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Design</td>
+    <td class="tg-81ec">さんみ</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">XFD</td>
+    <td class="tg-81ec">藤墅。</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Produce & Vocal</td>
+    <td class="tg-81ec">るる</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec" colspan="7">简介 / About</td>
+  </tr>
+  <tr>
+    <td class="tg-80ec tg-about-text" colspan="7">「こんにちは。お隣よろしいですか」<br>「あ、はい。どうぞ」<br>郵便屋は乗客の一人に声をかけ、その隣に座った。<br>ゆらり、ゆらり。<br>「あ、あの」<br>しばらく経ったあと、隣の乗客の少年は郵便屋にこう問うた。<br>「この列車はどこへ向かっていますか」<br><br>---<br>少年、テオは目を覚ますと列車に乗車していた。しかし、自分はこの列車に乗車した記憶がない。<br>ふと視線を落とすと右手に紙切れを握っていた。切符だ。<br>​ぼーっとする頭でなんとなく記憶を追ってみる。<br>すると、扉が開いた。鞄を持った女性が一人コンパートメントの中へ入ってくる。<br>​目で追っていると、彼女は自分の席の前で立ち止まり声をかけてきた。<br><br>​列車は必ず次の駅へ。後退は選べず、前進は回避できな。</td>
+  </tr>
+  <tr>
+    <td class="tg-515r" colspan="7">曲目 / Tracklist</td>
+  </tr>
+  <tr>
+    <td class="tg-ruru">Tr.1</td>
+    <td class="tg-ruru" colspan="4">Alternate Train</td>
+    <td class="tg-ruru" colspan="2">Vocal：るる</td>
+  </tr>
+</tbody></table>
+</div>
+
+---------------------------------------------------------------------------------------
+
 ### いま、ページをめくるとき—4th mini album<!-- 2026.04.26 -->
 <div class="table-wrapper" style="width:100%;overflow:visible;">
 <style>
@@ -250,7 +353,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   </tr></thead>
 <tbody>
   <tr>
-    <td class="tg-81ec" colspan="5" rowspan="13"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/%E3%81%84%E3%81%BE%E3%80%81%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E3%82%81%E3%81%8F%E3%82%8B%E3%81%A8%E3%81%8D.webp"  data-tilt data-tilt-max="5" alt="Image" width="400" height="379"></td>
+    <td class="tg-81ec" colspan="5" rowspan="13" style="vertical-align:middle;text-align:center"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/%E3%81%84%E3%81%BE%E3%80%81%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E3%82%81%E3%81%8F%E3%82%8B%E3%81%A8%E3%81%8D.webp"  data-tilt data-tilt-max="5" alt="Image" width="400" height="400" style="display:block;max-width:100%;height:auto;margin:auto"></td>
     <td class="tg-81ec">CD编号</td>
     <td class="tg-81ec">RURU-0004</td>
   </tr>
@@ -364,7 +467,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   </tr></thead>
 <tbody>
   <tr>
-    <td class="tg-81ec" colspan="5" rowspan="14"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/%E6%80%AA%E7%9B%97%E3%83%AB%E3%83%84%E3%82%A7%E3%83%AB%E3%81%AE%E8%8F%AF%E9%BA%97%E3%81%AA%E3%82%8B%E4%BA%88%E5%91%8A%E7%8A%B6.webp"  data-tilt data-tilt-max="5" alt="Image" width="400" height="379"></td>
+    <td class="tg-81ec" colspan="5" rowspan="14" style="vertical-align:middle;text-align:center"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/%E6%80%AA%E7%9B%97%E3%83%AB%E3%83%84%E3%82%A7%E3%83%AB%E3%81%AE%E8%8F%AF%E9%BA%97%E3%81%AA%E3%82%8B%E4%BA%88%E5%91%8A%E7%8A%B6.webp"  data-tilt data-tilt-max="5" alt="Image" width="400" height="400" style="display:block;max-width:100%;height:auto;margin:auto"></td>
     <td class="tg-81ec">CD编号</td>
     <td class="tg-81ec">RURU-0003</td>
   </tr>
@@ -487,7 +590,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   </tr></thead>
 <tbody>
   <tr>
-    <td class="tg-81ec" colspan="5" rowspan="13"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/bride-of-stay-noble.webp"  data-tilt data-tilt-max="5" alt="Image" width="400" height="379"></td>
+    <td class="tg-81ec" colspan="5" rowspan="13" style="vertical-align:middle;text-align:center"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/bride-of-stay-noble.webp"  data-tilt data-tilt-max="5" alt="Image" width="400" height="400" style="display:block;max-width:100%;height:auto;margin:auto"></td>
     <td class="tg-81ec">CD编号</td>
     <td class="tg-81ec">RURU-0002</td>
   </tr>
@@ -606,7 +709,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   </tr></thead>
 <tbody>
   <tr>
-    <td class="tg-81ec" colspan="5" rowspan="13"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/prima_littera.webp" data-tilt data-tilt-max="5" alt="Image" width="400" height="379"></td>
+    <td class="tg-81ec" colspan="5" rowspan="13" style="vertical-align:middle;text-align:center"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/prima_littera.webp" data-tilt data-tilt-max="5" alt="Image" width="400" height="400" style="display:block;max-width:100%;height:auto;margin:auto"></td>
     <td class="tg-81ec">CD编号</td>
     <td class="tg-81ec">RURU-0001</td>
   </tr>
@@ -716,7 +819,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   </tr></thead>
 <tbody>
   <tr>
-    <td class="tg-81ec" colspan="5" rowspan="16"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/AriableyeS-20th.webp" data-tilt data-tilt-max="5" alt="Image" width="400" height="400"></td>
+    <td class="tg-81ec" colspan="5" rowspan="16" style="vertical-align:middle;text-align:center"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/AriableyeS-20th.webp" data-tilt data-tilt-max="5" alt="Image" width="400" height="400" style="display:block;max-width:100%;height:auto;margin:auto"></td>
     <td class="tg-81ec">CD编号</td>
     <td class="tg-81ec">ARS-063</td>
   </tr>
@@ -844,7 +947,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   </tr></thead>
 <tbody>
   <tr>
-    <td class="tg-81ec" colspan="5" rowspan="15"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/Heritage_of_Harvest.webp" data-tilt data-tilt-max="5" alt="Image" width="400" height="400"></td>
+    <td class="tg-81ec" colspan="5" rowspan="15" style="vertical-align:middle;text-align:center"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/Heritage_of_Harvest.webp" data-tilt data-tilt-max="5" alt="Image" width="400" height="400" style="display:block;max-width:100%;height:auto;margin:auto"></td>
     <td class="tg-81ec">CD编号</td>
     <td class="tg-81ec">xxxxxxx</td>
   </tr>
@@ -968,7 +1071,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   </tr></thead>
 <tbody>
   <tr>
-    <td class="tg-81ec" colspan="5" rowspan="14"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/Reminiscia.webp" data-tilt data-tilt-max="5" alt="Image" width="400" height="394"></td>
+    <td class="tg-81ec" colspan="5" rowspan="14" style="vertical-align:middle;text-align:center"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/Reminiscia.webp" data-tilt data-tilt-max="5" alt="Image" width="400" height="394" style="display:block;max-width:100%;height:auto;margin:auto"></td>
     <td class="tg-81ec">CD编号</td>
     <td class="tg-81ec">ERCD-01</td>
   </tr>
@@ -1098,7 +1201,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   </tr></thead>
 <tbody>
   <tr>
-    <td class="tg-81ec" colspan="5" rowspan="13"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/violaine.webp" data-tilt data-tilt-max="5" alt="Image" width="400" height="400"></td>
+    <td class="tg-81ec" colspan="5" rowspan="13" style="vertical-align:middle;text-align:center"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/violaine.webp" data-tilt data-tilt-max="5" alt="Image" width="400" height="400" style="display:block;max-width:100%;height:auto;margin:auto"></td>
     <td class="tg-81ec">CD编号</td>
     <td class="tg-81ec">UTCD-043</td>
   </tr>
@@ -1209,7 +1312,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   </tr></thead>
 <tbody>
   <tr>
-    <td class="tg-81ec" colspan="5" rowspan="12"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/Aqua,Soda,Rainy.webp" data-tilt data-tilt-max="5" alt="Image" width="400" height="400"></td>
+    <td class="tg-81ec" colspan="5" rowspan="12" style="vertical-align:middle;text-align:center"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/Aqua,Soda,Rainy.webp" data-tilt data-tilt-max="5" alt="Image" width="400" height="400" style="display:block;max-width:100%;height:auto;margin:auto"></td>
     <td class="tg-81ec">CD编号</td>
     <td class="tg-81ec">—</td>
   </tr>
@@ -1311,7 +1414,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   </tr></thead>
 <tbody>
   <tr>
-    <td class="tg-81ec" colspan="5" rowspan="15"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/Pivot_SYNDROME.webp"  data-tilt data-tilt-max="5" alt="Image" width="400" height="400"></td>
+    <td class="tg-81ec" colspan="5" rowspan="15" style="vertical-align:middle;text-align:center"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/Pivot_SYNDROME.webp"  data-tilt data-tilt-max="5" alt="Image" width="400" height="400" style="display:block;max-width:100%;height:auto;margin:auto"></td>
     <td class="tg-81ec">CD编号</td>
     <td class="tg-81ec">—</td>
   </tr>
@@ -1461,7 +1564,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   </tr></thead>
 <tbody>
   <tr>
-    <td class="tg-81ec" colspan="5" rowspan="11"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/Explorer.webp"  data-tilt data-tilt-max="5" alt="Image" width="400" height="400"></td>
+    <td class="tg-81ec" colspan="5" rowspan="11" style="vertical-align:middle;text-align:center"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/Explorer.webp"  data-tilt data-tilt-max="5" alt="Image" width="400" height="400" style="display:block;max-width:100%;height:auto;margin:auto"></td>
     <td class="tg-81ec">CD编号</td>
     <td class="tg-81ec">wkwk-022</td>
   </tr>
@@ -1556,7 +1659,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   </tr></thead>
 <tbody>
   <tr>
-    <td class="tg-81ec" colspan="5" rowspan="12"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/スタートしたらあっちゅーま！.webp"  data-tilt data-tilt-max="5" alt="Image" width="400" height="400"></td>
+    <td class="tg-81ec" colspan="5" rowspan="12" style="vertical-align:middle;text-align:center"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/スタートしたらあっちゅーま！.webp"  data-tilt data-tilt-max="5" alt="Image" width="400" height="400" style="display:block;max-width:100%;height:auto;margin:auto"></td>
     <td class="tg-81ec">CD编号</td>
     <td class="tg-81ec">—</td>
   </tr>
@@ -1666,7 +1769,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   </tr></thead>
 <tbody>
   <tr>
-    <td class="tg-81ec" colspan="5" rowspan="16"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/AriableyeS-19th.webp" data-tilt data-tilt-max="5" alt="Image" width="400" height="400"></td>
+    <td class="tg-81ec" colspan="5" rowspan="16" style="vertical-align:middle;text-align:center"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/AriableyeS-19th.webp" data-tilt data-tilt-max="5" alt="Image" width="400" height="400" style="display:block;max-width:100%;height:auto;margin:auto"></td>
     <td class="tg-81ec">CD编号</td>
     <td class="tg-81ec">ARS-061</td>
   </tr>
@@ -1798,7 +1901,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   </tr></thead>
 <tbody>
   <tr>
-    <td class="tg-81ec" colspan="5" rowspan="17"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/Necromance～散りゆく桜花と屍者の国～.webp"  data-tilt data-tilt-max="5" alt="Image" width="400" height="400"></td>
+    <td class="tg-81ec" colspan="5" rowspan="17" style="vertical-align:middle;text-align:center"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/Necromance～散りゆく桜花と屍者の国～.webp"  data-tilt data-tilt-max="5" alt="Image" width="400" height="400" style="display:block;max-width:100%;height:auto;margin:auto"></td>
     <td class="tg-81ec">CD编号</td>
     <td class="tg-81ec">—</td>
   </tr>
@@ -1940,7 +2043,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   </tr></thead>
 <tbody>
   <tr>
-    <td class="tg-81ec" colspan="5" rowspan="14"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/Kaleido_Fragment.webp" data-tilt data-tilt-max="5" alt="Image" width="400" height="400"></td>
+    <td class="tg-81ec" colspan="5" rowspan="14" style="vertical-align:middle;text-align:center"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/Kaleido_Fragment.webp" data-tilt data-tilt-max="5" alt="Image" width="400" height="400" style="display:block;max-width:100%;height:auto;margin:auto"></td>
     <td class="tg-81ec">CD编号</td>
     <td class="tg-81ec">—</td>
   </tr>
@@ -2059,7 +2162,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   </tr></thead>
 <tbody>
   <tr>
-    <td class="tg-81ec" colspan="5" rowspan="15">
+    <td class="tg-81ec" colspan="5" rowspan="15" style="vertical-align:middle;text-align:center">
       <img src="https://pic.aulypc0x0.online/data/ruru_annual/music/Dicade_1.webp" data-tilt data-tilt-max="5" alt="Image" width="400" height="400" style="display:block;max-width:100%;height:auto;margin:0 auto 8px;">
       <img src="https://pic.aulypc0x0.online/data/ruru_annual/music/Dicade_2.webp" data-tilt data-tilt-max="5" alt="Image" width="400" height="400" style="display:block;max-width:100%;height:auto;margin:0 auto;">
     </td>
@@ -2272,7 +2375,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   </tr></thead>
 <tbody>
   <tr>
-    <td class="tg-81ec" colspan="5" rowspan="14"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/Lizmination_03.webp" data-tilt data-tilt-max="5" alt="Image" width="400" height="400"></td>
+    <td class="tg-81ec" colspan="5" rowspan="14" style="vertical-align:middle;text-align:center"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/Lizmination_03.webp" data-tilt data-tilt-max="5" alt="Image" width="400" height="400" style="display:block;max-width:100%;height:auto;margin:auto"></td>
     <td class="tg-81ec">CD编号</td>
     <td class="tg-81ec">UPCD-0004</td>
   </tr>
@@ -2386,7 +2489,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   </tr></thead>
 <tbody>
   <tr>
-    <td class="tg-81ec" colspan="5" rowspan="12"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/Season_Series_Single_Spring.webp" data-tilt data-tilt-max="5" alt="Image" width="400" height="400"></td>
+    <td class="tg-81ec" colspan="5" rowspan="12" style="vertical-align:middle;text-align:center"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/Season_Series_Single_Spring.webp" data-tilt data-tilt-max="5" alt="Image" width="400" height="400" style="display:block;max-width:100%;height:auto;margin:auto"></td>
     <td class="tg-81ec">CD编号</td>
     <td class="tg-81ec">-</td>
   </tr>
@@ -2485,7 +2588,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   </tr></thead>
 <tbody>
   <tr>
-    <td class="tg-81ec" colspan="5" rowspan="12"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/AriableyeS-崩壊の美学.webp" data-tilt data-tilt-max="5" alt="Image" width="400" height="379"></td>
+    <td class="tg-81ec" colspan="5" rowspan="12" style="vertical-align:middle;text-align:center"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/AriableyeS-崩壊の美学.webp" data-tilt data-tilt-max="5" alt="Image" width="400" height="400" style="display:block;max-width:100%;height:auto;margin:auto"></td>
     <td class="tg-81ec">CD编号</td>
     <td class="tg-81ec">无</td>
   </tr>
@@ -2573,7 +2676,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   </tr></thead>
 <tbody>
   <tr>
-    <td class="tg-81ec" colspan="5" rowspan="11"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/%E5%8F%8C%E6%98%9F%E3%81%AE%E7%B4%84%E6%9D%9F-recollection_of_stars-.webp" data-tilt data-tilt-max="5" alt="Image" width="400" height="379"></td>
+    <td class="tg-81ec" colspan="5" rowspan="11" style="vertical-align:middle;text-align:center"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/%E5%8F%8C%E6%98%9F%E3%81%AE%E7%B4%84%E6%9D%9F-recollection_of_stars-.webp" data-tilt data-tilt-max="5" alt="Image" width="400" height="400" style="display:block;max-width:100%;height:auto;margin:auto"></td>
     <td class="tg-81ec">CD编号</td>
     <td class="tg-81ec">xxxx-xxxx</td>
   </tr>
@@ -2683,7 +2786,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   </tr></thead>
 <tbody>
   <tr>
-    <td class="tg-81ec" colspan="5" rowspan="13"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/CRUEL_WINGS.webp" data-tilt data-tilt-max="5" alt="Image" width="400" height="379"></td>
+    <td class="tg-81ec" colspan="5" rowspan="13" style="vertical-align:middle;text-align:center"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/CRUEL_WINGS.webp" data-tilt data-tilt-max="5" alt="Image" width="400" height="400" style="display:block;max-width:100%;height:auto;margin:auto"></td>
     <td class="tg-81ec">CD编号</td>
     <td class="tg-81ec">xxxx-xxxx</td>
   </tr>
@@ -2794,7 +2897,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   </tr></thead>
 <tbody>
   <tr>
-    <td class="tg-81ec" colspan="5" rowspan="15"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/%E7%A9%BA%E8%AB%96%E3%82%B7%E3%83%B3%E3%82%B3%E3%83%9A%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3.webp" data-tilt data-tilt-max="5" alt="Image" width="400" height="379"></td>
+    <td class="tg-81ec" colspan="5" rowspan="15" style="vertical-align:middle;text-align:center"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/%E7%A9%BA%E8%AB%96%E3%82%B7%E3%83%B3%E3%82%B3%E3%83%9A%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3.webp" data-tilt data-tilt-max="5" alt="Image" width="400" height="400" style="display:block;max-width:100%;height:auto;margin:auto"></td>
     <td class="tg-81ec">CD编号</td>
     <td class="tg-81ec">xxxx-xxxx</td>
   </tr>
@@ -2922,7 +3025,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   </tr></thead>
 <tbody>
   <tr>
-    <td class="tg-81ec" colspan="5" rowspan="13"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/Precious_Blue.webp"  data-tilt data-tilt-max="5" alt="Image" width="400" height="379"></td>
+    <td class="tg-81ec" colspan="5" rowspan="13" style="vertical-align:middle;text-align:center"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/Precious_Blue.webp"  data-tilt data-tilt-max="5" alt="Image" width="400" height="400" style="display:block;max-width:100%;height:auto;margin:auto"></td>
     <td class="tg-81ec">CD编号</td>
     <td class="tg-81ec">xxxx-0004</td>
   </tr>
@@ -3028,7 +3131,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   </tr></thead>
 <tbody>
   <tr>
-    <td class="tg-81ec" colspan="5" rowspan="14"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/AriableyeS-18th.webp"  data-tilt data-tilt-max="5" alt="Image" width="400" height="379"></td>
+    <td class="tg-81ec" colspan="5" rowspan="14" style="vertical-align:middle;text-align:center"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/AriableyeS-18th.webp"  data-tilt data-tilt-max="5" alt="Image" width="400" height="400" style="display:block;max-width:100%;height:auto;margin:auto"></td>
     <td class="tg-81ec">CD编号</td>
     <td class="tg-81ec">ARS-059</td>
   </tr>
@@ -3160,7 +3263,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   </tr></thead>
 <tbody>
   <tr>
-    <td class="tg-81ec" colspan="5" rowspan="13"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/%E6%9C%88%E3%81%AE%E6%BA%80%E3%81%A1%E6%AC%A0%E3%81%91.webp"  data-tilt data-tilt-max="5" alt="Image" width="400" height="379"></td>
+    <td class="tg-81ec" colspan="5" rowspan="13" style="vertical-align:middle;text-align:center"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/%E6%9C%88%E3%81%AE%E6%BA%80%E3%81%A1%E6%AC%A0%E3%81%91.webp"  data-tilt data-tilt-max="5" alt="Image" width="400" height="400" style="display:block;max-width:100%;height:auto;margin:auto"></td>
     <td class="tg-81ec">CD编号</td>
     <td class="tg-81ec">LMCD-0014</td>
   </tr>
@@ -3275,7 +3378,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   </tr></thead>
 <tbody>
   <tr>
-    <td class="tg-81ec" colspan="5" rowspan="18"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/Replicant.webp" data-tilt data-tilt-max="5" width="400" height="379"></td>
+    <td class="tg-81ec" colspan="5" rowspan="18" style="vertical-align:middle;text-align:center"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/Replicant.webp" data-tilt data-tilt-max="5" width="400" height="400" style="display:block;max-width:100%;height:auto;margin:auto"></td>
     <td class="tg-81ec">CD编号</td>
     <td class="tg-81ec">ISLN-0002</td>
   </tr>
@@ -3415,7 +3518,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   </tr></thead>
 <tbody>
   <tr>
-    <td class="tg-81ec" colspan="5" rowspan="14"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/Phacelia_Blue-satella-.webp" data-tilt data-tilt-max="5" width="400" height="379"></td>
+    <td class="tg-81ec" colspan="5" rowspan="14" style="vertical-align:middle;text-align:center"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/Phacelia_Blue-satella-.webp" data-tilt data-tilt-max="5" width="400" height="400" style="display:block;max-width:100%;height:auto;margin:auto"></td>
     <td class="tg-81ec">CD编号</td>
     <td class="tg-81ec">UTCD-041</td>
   </tr>
@@ -3531,7 +3634,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   </tr></thead>
 <tbody>
   <tr>
-    <td class="tg-81ec" colspan="5" rowspan="12"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/Twilight_Ribbon.webp"  data-tilt data-tilt-max="5" alt="Image" width="400" height="379"></td>
+    <td class="tg-81ec" colspan="5" rowspan="12" style="vertical-align:middle;text-align:center"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/Twilight_Ribbon.webp"  data-tilt data-tilt-max="5" alt="Image" width="400" height="400" style="display:block;max-width:100%;height:auto;margin:auto"></td>
     <td class="tg-81ec">CD编号</td>
     <td class="tg-81ec">HKMI-0001</td>
   </tr>
@@ -3641,7 +3744,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   </tr></thead>
 <tbody>
   <tr>
-    <td class="tg-81ec" colspan="5" rowspan="14"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/AriableyeS-17th.webp"  data-tilt data-tilt-max="5" alt="Image" width="400" height="379"></td>
+    <td class="tg-81ec" colspan="5" rowspan="14" style="vertical-align:middle;text-align:center"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/AriableyeS-17th.webp"  data-tilt data-tilt-max="5" alt="Image" width="400" height="400" style="display:block;max-width:100%;height:auto;margin:auto"></td>
     <td class="tg-81ec">CD编号</td>
     <td class="tg-81ec">ARS-057</td>
   </tr>
@@ -3768,7 +3871,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   </tr></thead>
 <tbody>
   <tr>
-    <td class="tg-81ec" colspan="5" rowspan="15"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/Garden.webp"  data-tilt data-tilt-max="5" alt="Image" width="400" height="379"></td>
+    <td class="tg-81ec" colspan="5" rowspan="15" style="vertical-align:middle;text-align:center"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/Garden.webp"  data-tilt data-tilt-max="5" alt="Image" width="400" height="400" style="display:block;max-width:100%;height:auto;margin:auto"></td>
     <td class="tg-81ec">CD编号</td>
     <td class="tg-81ec">ISLN-0001</td>
   </tr>
@@ -3902,7 +4005,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   </tr></thead>
 <tbody>
   <tr>
-    <td class="tg-81ec" colspan="5" rowspan="12"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/Starlight_Palette.webp"  data-tilt data-tilt-max="5" alt="Image" width="400" height="379"></td>
+    <td class="tg-81ec" colspan="5" rowspan="12" style="vertical-align:middle;text-align:center"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/Starlight_Palette.webp"  data-tilt data-tilt-max="5" alt="Image" width="400" height="400" style="display:block;max-width:100%;height:auto;margin:auto"></td>
     <td class="tg-81ec">CD编号</td>
     <td class="tg-81ec">JKCD-0006</td>
   </tr>
@@ -4009,7 +4112,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   </tr></thead>
 <tbody>
   <tr>
-    <td class="tg-81ec" colspan="5" rowspan="13"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/Lizmination_02.webp"  data-tilt data-tilt-max="5" alt="Image" width="400" height="379"></td>
+    <td class="tg-81ec" colspan="5" rowspan="13" style="vertical-align:middle;text-align:center"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/Lizmination_02.webp"  data-tilt data-tilt-max="5" alt="Image" width="400" height="400" style="display:block;max-width:100%;height:auto;margin:auto"></td>
     <td class="tg-81ec">CD编号</td>
     <td class="tg-81ec">UPCD-0003</td>
   </tr>
@@ -4120,7 +4223,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   </tr></thead>
 <tbody>
   <tr>
-    <td class="tg-81ec" colspan="5" rowspan="12"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/Blast_Parade.webp"  data-tilt data-tilt-max="5" alt="Image" width="400" height="379"></td>
+    <td class="tg-81ec" colspan="5" rowspan="12" style="vertical-align:middle;text-align:center"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/Blast_Parade.webp"  data-tilt data-tilt-max="5" alt="Image" width="400" height="400" style="display:block;max-width:100%;height:auto;margin:auto"></td>
     <td class="tg-81ec">CD编号</td>
     <td class="tg-81ec">XXXX-XXXX</td>
   </tr>
@@ -4225,7 +4328,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   </tr></thead>
 <tbody>
   <tr>
-    <td class="tg-81ec" colspan="5" rowspan="14"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/AriableyeS-16th.webp" data-tilt data-tilt-max="5" alt="Image" width="400" height="379"></td>
+    <td class="tg-81ec" colspan="5" rowspan="14" style="vertical-align:middle;text-align:center"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/AriableyeS-16th.webp" data-tilt data-tilt-max="5" alt="Image" width="400" height="400" style="display:block;max-width:100%;height:auto;margin:auto"></td>
     <td class="tg-81ec">CD编号</td>
     <td class="tg-81ec">ARS-055</td>
   </tr>
@@ -4347,7 +4450,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   </tr></thead>
 <tbody>
   <tr>
-    <td class="tg-81ec" colspan="5" rowspan="14"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/Heritage_of_Summer.webp"  data-tilt data-tilt-max="5" alt="Image" width="400" height="379"></td>
+    <td class="tg-81ec" colspan="5" rowspan="14" style="vertical-align:middle;text-align:center"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/Heritage_of_Summer.webp"  data-tilt data-tilt-max="5" alt="Image" width="400" height="400" style="display:block;max-width:100%;height:auto;margin:auto"></td>
     <td class="tg-81ec">CD编号</td>
     <td class="tg-81ec">ISLN-1001</td>
   </tr>
@@ -4467,7 +4570,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   </tr></thead>
 <tbody>
   <tr>
-    <td class="tg-81ec" colspan="5" rowspan="12"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/Dreams_in_Dreams.webp"  data-tilt data-tilt-max="5" alt="Image" width="400" height="379"></td>
+    <td class="tg-81ec" colspan="5" rowspan="12" style="vertical-align:middle;text-align:center"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/Dreams_in_Dreams.webp"  data-tilt data-tilt-max="5" alt="Image" width="400" height="400" style="display:block;max-width:100%;height:auto;margin:auto"></td>
     <td class="tg-81ec">CD编号</td>
     <td class="tg-81ec">无</td>
   </tr>
@@ -4584,7 +4687,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   </tr></thead>
 <tbody>
   <tr>
-    <td class="tg-81ec" colspan="5" rowspan="12"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/Aether_Wind.webp"  data-tilt data-tilt-max="5" alt="Image" width="400" height="379"></td>
+    <td class="tg-81ec" colspan="5" rowspan="12" style="vertical-align:middle;text-align:center"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/Aether_Wind.webp"  data-tilt data-tilt-max="5" alt="Image" width="400" height="400" style="display:block;max-width:100%;height:auto;margin:auto"></td>
     <td class="tg-81ec">CD编号</td>
     <td class="tg-81ec">XXXX-XXXX</td>
   </tr>
@@ -4691,7 +4794,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   </tr></thead>
 <tbody>
   <tr>
-    <td class="tg-81ec" colspan="5" rowspan="15"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/un@ngelic..webp"  data-tilt data-tilt-max="5" alt="Image" width="400" height="379"></td>
+    <td class="tg-81ec" colspan="5" rowspan="15" style="vertical-align:middle;text-align:center"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/un@ngelic..webp"  data-tilt data-tilt-max="5" alt="Image" width="400" height="400" style="display:block;max-width:100%;height:auto;margin:auto"></td>
     <td class="tg-81ec">CD编号</td>
     <td class="tg-81ec">无</td>
   </tr>
@@ -4805,7 +4908,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   </tr></thead>
 <tbody>
   <tr>
-    <td class="tg-81ec" colspan="5" rowspan="12"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/AriableyeS-Raison_d%E2%80%99etre.webp" data-tilt data-tilt-max="5" alt="Image" width="400" height="379"></td>
+    <td class="tg-81ec" colspan="5" rowspan="12" style="vertical-align:middle;text-align:center"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/AriableyeS-Raison_d%E2%80%99etre.webp" data-tilt data-tilt-max="5" alt="Image" width="400" height="400" style="display:block;max-width:100%;height:auto;margin:auto"></td>
     <td class="tg-81ec">CD编号</td>
     <td class="tg-81ec">无</td>
   </tr>
@@ -4892,7 +4995,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   </tr></thead>
 <tbody>
   <tr>
-    <td class="tg-81ec" colspan="5" rowspan="14"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/AriableyeS-15th.webp" data-tilt data-tilt-max="5" alt="Image" width="400" height="379"></td>
+    <td class="tg-81ec" colspan="5" rowspan="14" style="vertical-align:middle;text-align:center"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/AriableyeS-15th.webp" data-tilt data-tilt-max="5" alt="Image" width="400" height="400" style="display:block;max-width:100%;height:auto;margin:auto"></td>
     <td class="tg-81ec">CD编号</td>
     <td class="tg-81ec">ARS-053</td>
   </tr>
@@ -5015,7 +5118,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   </tr></thead>
 <tbody>
   <tr>
-    <td class="tg-81ec" colspan="5" rowspan="9"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/J-Eurodance_Stirike!!.webp"  data-tilt data-tilt-max="5" alt="Image" width="400" height="379"></td>
+    <td class="tg-81ec" colspan="5" rowspan="9" style="vertical-align:middle;text-align:center"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/J-Eurodance_Stirike!!.webp"  data-tilt data-tilt-max="5" alt="Image" width="400" height="400" style="display:block;max-width:100%;height:auto;margin:auto"></td>
     <td class="tg-81ec">CD编号</td>
     <td class="tg-81ec">DPSCD-0024</td>
   </tr>
@@ -5126,7 +5229,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   </tr></thead>
 <tbody>
   <tr>
-    <td class="tg-81ec" colspan="5" rowspan="14"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/AriableyeS-14th.webp" data-tilt data-tilt-max="5" alt="Image" width="400" height="379"></td>
+    <td class="tg-81ec" colspan="5" rowspan="14" style="vertical-align:middle;text-align:center"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/AriableyeS-14th.webp" data-tilt data-tilt-max="5" alt="Image" width="400" height="400" style="display:block;max-width:100%;height:auto;margin:auto"></td>
     <td class="tg-81ec">CD编号</td>
     <td class="tg-81ec">ARS-051</td>
   </tr>
@@ -5253,7 +5356,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   </tr></thead>
 <tbody>
   <tr>
-    <td class="tg-81ec" colspan="5" rowspan="14"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/AriableyeS-13th.webp" data-tilt data-tilt-max="5" alt="Image" width="400" height="379"></td>
+    <td class="tg-81ec" colspan="5" rowspan="14" style="vertical-align:middle;text-align:center"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/AriableyeS-13th.webp" data-tilt data-tilt-max="5" alt="Image" width="400" height="400" style="display:block;max-width:100%;height:auto;margin:auto"></td>
     <td class="tg-81ec">CD编号</td>
     <td class="tg-81ec">ARS-049</td>
   </tr>
@@ -5343,6 +5446,14 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
 ---------------------------------------------------------------------------------------
 
 # 活动出演
+## 2026年<!-- 活动出演 2026-->
+### 薄明林間学校<!-- 2026.08.22 -->
+
+
+### 少女群像曲vol.2<!-- 2026.05.16 -->
+
+
+
 ## 2025年<!-- 活动出演 2025-->
 ### 月乃 Birthdayワンマンライブ Lunatic Selenades５ 〜月の<span style="color:#ff9900">满</span>ち<span style="color:#cc0000">欠</span>け〜<!-- 2025.11.30 -->
 <div class="table-wrapper" style="width:100%;overflow:visible;">
@@ -5383,7 +5494,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   <tr>
   </tr>
   <tr>
-    <td class="tg-81ec" colspan="5" rowspan="14"><img src="https://pic.aulypc0x0.online/data/ruru_annual/live/tsuki_nxo-Lunatic_Selenades_5.webp" data-tilt data-tilt-max="5" width="400" height="565"></td>
+    <td class="tg-81ec" colspan="5" rowspan="14" style="vertical-align:middle;text-align:center"><img src="https://pic.aulypc0x0.online/data/ruru_annual/live/tsuki_nxo-Lunatic_Selenades_5.webp" data-tilt data-tilt-max="5" width="400" height="565" style="display:block;max-width:100%;height:auto;margin:auto"></td>
     <td class="tg-81ec">日期</td>
     <td class="tg-81ec" colspan="2">2025.11.30(Sun)</td>
   </tr>
@@ -5522,7 +5633,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   <tr>
   </tr>
   <tr>
-    <td class="tg-81ec" colspan="5" rowspan="9"><img src="https://pic.aulypc0x0.online/data/ruru_annual/live/Ariabl'eyeS_Concept_Live_Show_Little-Witch-Safira.webp" data-tilt data-tilt-max="5" width="400" height="245"></td>
+    <td class="tg-81ec" colspan="5" rowspan="9" style="vertical-align:middle;text-align:center"><img src="https://pic.aulypc0x0.online/data/ruru_annual/live/Ariabl'eyeS_Concept_Live_Show_Little-Witch-Safira.webp" data-tilt data-tilt-max="5" width="400" height="245" style="display:block;max-width:100%;height:auto;margin:auto"></td>
     <td class="tg-81ec">日期</td>
     <td class="tg-81ec" colspan="2">2025.05.10(Sat)</td>
   </tr>
@@ -5559,7 +5670,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
     <td class="tg-81ec">2600JPY (+D)</td>
   </tr>
   <tr>
-    <td class="tg-855q" colspan="5" rowspan="8"><img src="https://pic.aulypc0x0.online/data/ruru_annual/live/ariableyes_live_tracklist.webp" data-tilt data-tilt-max="5" width="400" height="284"></td>
+    <td class="tg-855q" colspan="5" rowspan="8" style="vertical-align:middle;text-align:center"><img src="https://pic.aulypc0x0.online/data/ruru_annual/live/ariableyes_live_tracklist.webp" data-tilt data-tilt-max="5" width="400" height="284" style="display:block;max-width:100%;height:auto;margin:auto"></td>
     <td class="tg-81ec" rowspan="3">Member</td>
     <td class="tg-81ec">Vo.</td>
     <td class="tg-81ec">Luna</td>
@@ -5636,8 +5747,8 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   <tr>
   </tr>
   <tr>
-    <td class="tg-81ec" colspan="5" rowspan="14"><img src="https://pic.aulypc0x0.online/data/ruru_annual/live/Discovery_Music!!2025-in_Toyama.webp" data-tilt data-tilt-max="5" width="365" height=""></td>
-    <td class="tg-81ec" colspan="4" rowspan="14"><img src="https://pic.aulypc0x0.online/data/ruru_annual/live/Discovery_Music!!2025-in_Toyama_memberlist.webp" data-tilt data-tilt-max="5" width="" height=""></td>
+    <td class="tg-81ec" colspan="5" rowspan="14" style="vertical-align:middle;text-align:center"><img src="https://pic.aulypc0x0.online/data/ruru_annual/live/Discovery_Music!!2025-in_Toyama.webp" data-tilt data-tilt-max="5" width="365" height="" style="display:block;max-width:100%;height:auto;margin:auto"></td>
+    <td class="tg-81ec" colspan="4" rowspan="14" style="vertical-align:middle;text-align:center"><img src="https://pic.aulypc0x0.online/data/ruru_annual/live/Discovery_Music!!2025-in_Toyama_memberlist.webp" data-tilt data-tilt-max="5" width="" height="" style="display:block;max-width:100%;height:auto;margin:auto"></td>
   </tr>
   <tr>
   </tr>
@@ -5767,7 +5878,7 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   <tr>
   </tr>
   <tr>
-    <td class="tg-hnyg" colspan="6" rowspan="9"><img src="https://pic.aulypc0x0.online/data/ruru_annual/live/tver_1.webp" data-tilt data-tilt-max="5" width="400" height="225"></td>
+    <td class="tg-hnyg" colspan="6" rowspan="9" style="vertical-align:middle;text-align:center"><img src="https://pic.aulypc0x0.online/data/ruru_annual/live/tver_1.webp" data-tilt data-tilt-max="5" width="400" height="225" style="display:block;max-width:100%;height:auto;margin:auto"></td>
     <td class="tg-81ec" rowspan="9">🏆受賞作品🏆<br><br>投稿者:るるの郵便屋さん @rull0ll<br><br>♪ オーバーレイ・ワールド
 </td>
   </tr>
@@ -5788,9 +5899,9 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
   <tr>
   </tr>
   <tr>
-    <td class="tg-hnyg" colspan="3" rowspan="8"><img src="https://pic.aulypc0x0.online/data/ruru_annual/live/tver_2.webp" data-tilt data-tilt-max="5" width="300" height="300"></td>
-    <td class="tg-hnyg" colspan="3" rowspan="8"><img src="https://pic.aulypc0x0.online/data/ruru_annual/live/tver_3.webp" data-tilt data-tilt-max="5" width="300" height="365"></td>
-    <td class="tg-81ec" rowspan="8"><img src="https://pic.aulypc0x0.online/data/ruru_annual/live/tver_4.webp" width="300" data-tilt data-tilt-max="5" height="365"></td>
+    <td class="tg-hnyg" colspan="3" rowspan="8" style="vertical-align:middle;text-align:center"><img src="https://pic.aulypc0x0.online/data/ruru_annual/live/tver_2.webp" data-tilt data-tilt-max="5" width="300" height="300" style="display:block;max-width:100%;height:auto;margin:auto"></td>
+    <td class="tg-hnyg" colspan="3" rowspan="8" style="vertical-align:middle;text-align:center"><img src="https://pic.aulypc0x0.online/data/ruru_annual/live/tver_3.webp" data-tilt data-tilt-max="5" width="300" height="365" style="display:block;max-width:100%;height:auto;margin:auto"></td>
+    <td class="tg-81ec" rowspan="8" style="vertical-align:middle;text-align:center"><img src="https://pic.aulypc0x0.online/data/ruru_annual/live/tver_4.webp" width="300" data-tilt data-tilt-max="5" height="365" style="display:block;max-width:100%;height:auto;margin:auto"></td>
   </tr>
   <tr>
   </tr>

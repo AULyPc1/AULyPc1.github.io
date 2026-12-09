@@ -37,10 +37,17 @@ if (Array.isArray(categories) && categories.length > 0) {
 	);
 }
 
+function getArchiveDate(post: (typeof posts)[number]) {
+	return post.data.updated &&
+		post.data.updated.getTime() > post.data.published.getTime()
+		? post.data.updated
+		: post.data.published;
+}
+
 const groups: { year: number; posts: typeof posts }[] = (() => {
 	const groupedPosts = posts.reduce(
 		(grouped: { [year: number]: typeof posts }, post) => {
-			const year = post.data.published.getFullYear();
+			const year = getArchiveDate(post).getFullYear();
 			if (!grouped[year]) {
 				grouped[year] = [];
 			}
@@ -52,7 +59,7 @@ const groups: { year: number; posts: typeof posts }[] = (() => {
 
 	for (const yearPosts of Object.values(groupedPosts)) {
 		yearPosts.sort(
-			(a, b) => b.data.published.getTime() - a.data.published.getTime(),
+			(a, b) => getArchiveDate(b).getTime() - getArchiveDate(a).getTime(),
 		);
 	}
 
@@ -97,7 +104,7 @@ function formatTag(tag: string[]) {
                         <div class="flex flex-row justify-start items-center h-full">
                             <!-- date -->
                             <div class="w-[15%] md:w-[10%] transition text-sm text-right text-50">
-                                {formatDate(post.data.published)}
+                                {formatDate(getArchiveDate(post))}
                             </div>
                             <!-- dot and line -->
                             <div class="w-[15%] md:w-[10%] relative dash-line h-full flex items-center">
