@@ -42,10 +42,8 @@ If there is any infringement, please contact me to delete
 :::
 
 后续计划  
-1.对各视频及音频进行本地缓存整理汇总  
+1.对视频、音频、以及特设网站进行本地缓存整理汇总  
 2.增添ruru在twitter及twitcasting有关直播时间点  
-3.ruru作为声优CV出演藤墅。的一部文字游戏中【ミスリアの花園】的有关整理  
-:::
 
 ---------
 # 简介
@@ -784,6 +782,111 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
 
 # 合作作品
 ## 2026年<!-- 合作作品 2026-->
+### 放課後アップデートfeat. 薄明生徒会（月乃×つぐ×るる） —— 暗雨Anyu<!-- 2025.11.17 -->
+<div class="table-wrapper" style="width:100%;overflow:visible;">
+<style>
+.tg  {border-collapse:collapse;border-spacing:0;}
+.tg td{border-color:black;border-style:solid;border-width:1px;font-family:"LXGW WenKai Screen" Arial, sans-serif;font-size:14px;
+  overflow:hidden;padding:5px 5px;word-break:normal;}
+.tg th{border-color:black;border-style:solid;border-width:1px;font-family:"LXGW WenKai Screen" Arial, sans-serif;font-size:14px;
+  font-weight:normal;overflow:hidden;padding:5px 5px;word-break:normal;}
+.tg .tg-81ec{background-color:#ffffff;border-color:#c0c0c0;text-align:center;vertical-align:top}
+.tg .tg-ruru{background-color:#ffffff;border-color:#c0c0c0;color:#e597b2;text-align:center;vertical-align:top}
+.tg .tg-4ipx{background-color:#ffffff;border-color:#c0c0c0;font-weight:bold;text-align:center;vertical-align:top}
+.tg .tg-515r{background-color:#ffffff;border-color:#c0c0c0;font-size:100%;text-align:center;vertical-align:top}
+.tg img {max-width:100%;height:auto;display:block;margin:auto;}
+/* 让表格缩放时居中 */
+.scale-table {
+  margin: 0 auto;
+  display: block;
+}
+</style>
+<table class="tg scale-table" style="table-layout: fixed; width: 800px"><colgroup>
+<col style="width: 127px">
+<col style="width: 64px">
+<col style="width: 50px">
+<col style="width: 108px">
+<col style="width: 65px">
+<col style="width: 142px">
+<col style="width: 244px">
+</colgroup>
+<thead>
+  <tr>
+    <th class="tg-4ipx" colspan="5">放課後アップデートfeat. 薄明生徒会（月乃×つぐ×るる）</th> <!-- 专辑名称-->
+    <th class="tg-81ec" colspan="2">暗雨Anyu</th> <!-- 社团/创作者-->
+  </tr></thead>
+<tbody>
+  <tr>
+    <td class="tg-81ec" colspan="5" rowspan="12" style="vertical-align:middle;text-align:center"><img src="https://pic.aulypc0x0.online/data/ruru_annual/music/.webp" data-tilt data-tilt-max="5" alt="Image" width="400" height="400" style="display:block;max-width:100%;height:auto;margin:auto"></td>
+    <td class="tg-81ec">CD编号</td>
+    <td class="tg-81ec">-</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">日期</td>
+    <td class="tg-81ec">2026-10-21 </td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">价格</td>
+    <td class="tg-81ec">-</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">Youtube</td>
+    <td class="tg-81ec">https://www.youtube.com/watch?v=</td>
+  </tr>
+  <tr>
+  </tr>
+  <tr>
+  </tr>
+  <tr>
+    <td class="tg-81ec" colspan="2">Credit / Staff</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">music & arrangement</td>
+    <td class="tg-81ec">暗雨Anyu</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">lyrics</td>
+    <td class="tg-81ec">ことの</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">electric guitar</td>
+    <td class="tg-81ec">__taku_mi</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">acoustic guitar</td>
+    <td class="tg-81ec">クックルP</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">bass</td>
+    <td class="tg-81ec">うー</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">mix & mastering</td>
+    <td class="tg-81ec">バロン</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">illustration</td>
+    <td class="tg-81ec">5ma.</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">design</td>
+    <td class="tg-81ec">ほそい</td>
+  </tr>
+  <tr>
+    <td class="tg-81ec">movie</td>
+    <td class="tg-81ec">Ao</td>
+  </tr>
+  <tr>
+    <td class="tg-515r" colspan="7">曲目 / Tracklist</td>
+  </tr>
+  <tr>
+    <td class="tg-ruru">Tr.1</td>
+    <td class="tg-ruru" colspan="4">放課後アップデート feat. 薄明生徒会</td>
+    <td class="tg-ruru" colspan="2">Vocal :月乃×つぐ×るる</td>
+  </tr>
+</tbody></table>
+</div>
+
 ### 憑影リタニア —— Ariabl'eyeS 20th Mini Album<!-- 2026.10.25 -->
 <div class="table-wrapper" style="width:100%;overflow:visible;">
 <style>
@@ -5446,6 +5549,12 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
 ---------------------------------------------------------------------------------------
 
 # 活动出演
+## 2027年<!-- 活动出演 2027-->
+### Ariabl'eyeS 5th Live Show——Oblivie Memoria<!-- 2027.05.15 -->
+
+
+---------------------------------------------------------------------------------------
+
 ## 2026年<!-- 活动出演 2026-->
 ### 薄明林間学校<!-- 2026.08.22 -->
 
@@ -5453,6 +5562,10 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
 ### 少女群像曲vol.2<!-- 2026.05.16 -->
 
 
+### どりーま(D-reamer) 第7回<!-- 2026.01.11 -->
+
+
+---------------------------------------------------------------------------------------
 
 ## 2025年<!-- 活动出演 2025-->
 ### 月乃 Birthdayワンマンライブ Lunatic Selenades５ 〜月の<span style="color:#ff9900">满</span>ち<span style="color:#cc0000">欠</span>け〜<!-- 2025.11.30 -->
@@ -5836,6 +5949,8 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
 </tbody></table>
 </div>
 
+---------------------------------------------------------------------------------------
+
 ## 2024年<!-- 活动出演 2024-->
 ### 関内デビル——教えて！基板のキコちゃん<!-- 2024.05.24 -->
 <div class="table-wrapper" style="width:100%;overflow:visible;">
@@ -5922,7 +6037,16 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
 
 ---------------------------------------------------------------------------------------
 
-# Youtube自投稿
+# 其他出演
+## ミスリアの花園
+
+
+
+
+
+---------------------------------------------------------------------------------------
+
+# Youtube 自投稿
 
 :::note
 收录ruru官方YouTube投稿视频  
@@ -7159,12 +7283,18 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
 
 ---------------------------------------------------------------------------------------
 
-# Youtube 特殊投稿
+# 直播 配信
+## Twitcast
 
-:::note
-此特殊投稿是ruru作为声优CV出演藤墅。的一部文字游戏中  
-【ミスリアの花園】  
 
-待整理  
-:::
+---------------------------------------------------------------------------------------
 
+## Youtube
+
+
+---------------------------------------------------------------------------------------
+
+## X(Twitter)
+
+
+---------------------------------------------------------------------------------------
