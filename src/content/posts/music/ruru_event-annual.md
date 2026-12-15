@@ -5550,6 +5550,10 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
 
 # 活动出演
 ## 2027年<!-- 活动出演 2027-->
+### Ruru's Post Office 1st Live —— ONE-WAY TICKET<!-- 2027.06.12 -->
+
+
+
 ### Ariabl'eyeS 5th Live Show——Oblivie Memoria<!-- 2027.05.15 -->
 
 
@@ -5559,7 +5563,9 @@ ruru的形象由[らいす](https://x.com/next3146)老师进行设计
 ### 薄明林間学校<!-- 2026.08.22 -->
 
 
+
 ### 少女群像曲vol.2<!-- 2026.05.16 -->
+
 
 
 ### どりーま(D-reamer) 第7回<!-- 2026.01.11 -->
