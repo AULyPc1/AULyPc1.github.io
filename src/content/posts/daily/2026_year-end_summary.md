@@ -74,7 +74,7 @@ Voigtlander 50/1.5 S Nokton Aspherical 和 Voigtlander S 85/3.5 APO-Lanthar，�
 今年依旧日常明日方舟和终末地  
 时不时和VRC朋友玩一些多人的游戏，像什么渔力全开、l4d2、绝地潜兵2什么的  
 所以每天晚上都是一天最快乐的时间  
-VRC的累计时长也来到了2500小时多  
+截止到2026年12月16日，VRC的累计时长也来到了2643小时  
   
 ![](https://pic.aulypc0x0.online/data/2026_year-end_summary/steam2026_vrc.webp)  
   
