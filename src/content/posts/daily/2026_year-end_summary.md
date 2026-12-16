@@ -1,6 +1,7 @@
 ---
 title: 2026年 年终总结
 published: 2026-11-23
+updated: 2026-12-16
 description: 'Byebye 2026'
 image: ''
 tags: [年终]
@@ -33,6 +34,10 @@ series: 年终总结
 今年音乐也没怎么听，差不多集中在上下班路上吧  
 wyy、ytmusic、spotify还有本地来回换着用，各有各的优点吧  
 但感觉还是听本地的多一些  
+油管上今年看的好杂，歌回、摄影、日常等等  
+  
+![](https://pic.aulypc0x0.online/data/2026_year-end_summary/youtube2026.webp)  
+  
 
 # 摄影方面  
 今年新入手了新系统——尼康旁轴系统  
@@ -70,6 +75,8 @@ Voigtlander 50/1.5 S Nokton Aspherical 和 Voigtlander S 85/3.5 APO-Lanthar，�
 时不时和VRC朋友玩一些多人的游戏，像什么渔力全开、l4d2、绝地潜兵2什么的  
 所以每天晚上都是一天最快乐的时间  
 VRC的累计时长也来到了2500小时多  
+  
+![](https://pic.aulypc0x0.online/data/2026_year-end_summary/steam2026_vrc.webp)  
   
 但今年没玩什么新游戏，毕竟笔记本已经是7年前的了，一些游戏开了最低画质也不是很流畅  
 还不如等配主机后，游戏打折时再买  
