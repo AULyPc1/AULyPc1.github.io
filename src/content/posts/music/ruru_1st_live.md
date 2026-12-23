@@ -1,7 +1,7 @@
 ---
 title: Ruru's Post Office 1st Live —— ONE-WAY TICKET
 published: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-23
 description: "等了三年，终于等到るる的首次个人live"
 image: "https://pic.aulypc0x0.online/data/ruru_1st_live/1st_live_cover.webp"
 tags: [同人音乐, るる]
@@ -31,7 +31,7 @@ series: 同人音乐相关
 
 <table><tr>
 <td><img src="https://pic.aulypc0x0.online/data/ruru_1st_live/1st_live_price.webp" border=0 width=450 height="" ></td>
-<td><img src="https://pic.aulypc0x0.online/data/ruru_1st_live/1st_live_reserve.webp" border=0 width=250 height="" ></td>
+<td><img src="https://pic.aulypc0x0.online/data/ruru_1st_live/1st_live_reserve_1.webp" border=0 width=250 height="" ></td>
 </tr></table>
 
 当天晚上就开始准备签证、看机票了www  
@@ -70,3 +70,30 @@ nono老师那边还没动静，所以就取消了，对不起了nono老师
 第一次约稿原来是这种感觉  
 后面有空该看看做花篮的店了  
 下次更新应该是12月23号抽票通知的那天了  
+
+-----------------
+
+22号下班回到家后就一直忐忑不安  
+等到22号23点，也就是日本时间23号0点，结果邮箱一点动静都没有  
+购票网站和邮箱反复刷新，手机也没收到是否入账成功的短信  
+看来今天注定是煎熬的一天  
+
+也不知道上午刷新了多少次网站和邮箱  
+10:43突然看到邮箱里蹦出来一条通知，是抽选结果!  
+看到是抽选结果通知后，心率顿时上来了，手有点发抖有点发软，头晕晕的  
+看到邮件正文中抽中的通知后，悬着的心终于放下来了  
+
+<table><tr>
+<td><img src="https://pic.aulypc0x0.online/data/ruru_1st_live/1st_live_reserve_2.webp" border=0 width="" height="" ></td>
+</tr></table>
+
+但去网站看到座位号后，又却高兴不起来，位置有点太偏了  
+在第三排最右边  
+10:52时，夜的抽选结果也出来了，没有中，更开心不起来了  
+但还是安慰自己，起码有张VIP了  
+打算正式抽选时 昼VIP、夜VIP、夜普票都抽下，看看有没有机会能抽到昼VIP更好的位置  
+
+<table><tr>
+<td><img src="https://pic.aulypc0x0.online/data/ruru_1st_live/seat_1.webp" border=0 width="350" height="" ></td>
+<td><img src="https://pic.aulypc0x0.online/data/ruru_1st_live/seat_2.webp" border=0 width="250" height="" ></td>
+</tr></table>

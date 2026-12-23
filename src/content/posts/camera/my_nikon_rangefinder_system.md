@@ -167,6 +167,13 @@ Nikkor-Q·C 13.5cm f3.5是在1950年代初推出的旁轴中长焦镜头，来�
 福伦达于2003年4月发布这颗镜头，但短短几年后，于2005年4月就宣布停产该镜头  
 福伦达 Nokton 50/1.5 S 非球面镜头，这颗镜头全球限量700支，是尼康旁轴相机卡口唯一一款50mm非球面镜头  
 它是尼康旁轴相机外卡口的第二款50mm镜头，第一款是传奇的50/1.1 Nikkor镜头  
+
+关于福伦达S口的详细介绍，可以去看看下面这个网站👇  
+
+<div class="lnk" onclick="window.open('https://www.cameraquest.com/nrfVClens.htm', '_blank');">
+    <div class="gc-titlebar" style="display: flex;align-items: center;justify-content: space-between;margin-bottom: .5rem;color: var(--tw-prose-headings);font-size: 1.25rem;font-weight: 500;">Voigtlander SC Lenses</div>
+    <div> Voigtlander SC Lenses for Classic Nikon and Contax Rangefinders!</div>
+</div>
   
 ## Voigtlander S 85/3.5 APO-Lanthar  
   
